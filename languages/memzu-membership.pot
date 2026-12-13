@@ -1,0 +1,6402 @@
+# Copyright (C) 2026 Plugsbe
+# This file is distributed under the GPLv2 or later.
+msgid ""
+msgstr ""
+"Project-Id-Version: Memzu – Membership, User Registration & Login 1.0.0\n"
+"Report-Msgid-Bugs-To: https://wordpress.org/support/plugin/memzu-membership\n"
+"Last-Translator: FULL NAME <EMAIL@ADDRESS>\n"
+"Language-Team: LANGUAGE <LL@li.org>\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"POT-Creation-Date: 2026-11-30T16:45:14+00:00\n"
+"PO-Revision-Date: YEAR-MO-DA HO:MI+ZONE\n"
+"X-Generator: WP-CLI 2.12.0\n"
+"X-Domain: memzu-membership\n"
+
+#. Plugin Name of the plugin
+#: memzu-membership.php
+msgid "Memzu – Membership, User Registration & Login"
+msgstr ""
+
+#. Description of the plugin
+#: memzu-membership.php
+msgid "Registration and login form builder with ready-made designs, member accounts, free and paid memberships with PayPal, and content restriction."
+msgstr ""
+
+#. Author of the plugin
+#: memzu-membership.php
+msgid "Plugsbe"
+msgstr ""
+
+#. Author URI of the plugin
+#: memzu-membership.php
+msgid "https://plugsbe.com/"
+msgstr ""
+
+#: includes/admin/class-memzu-admin.php:24
+#: resources/js/admin-app.js:18
+#: resources/js/admin-app.js:19
+msgid "Dashboard"
+msgstr ""
+
+#: includes/admin/class-memzu-admin.php:25
+#: resources/js/admin-app.js:21
+#: resources/js/admin-app.js:373
+#: resources/js/admin-pages.js:245
+#: resources/js/admin-pages.js:295
+msgid "Members"
+msgstr ""
+
+#: includes/admin/class-memzu-admin.php:26
+#: includes/class-memzu-privacy.php:90
+#: resources/js/admin-app.js:25
+#: resources/js/admin-pages-2.js:757
+#: resources/js/admin-pages-2.js:989
+#: resources/js/admin-pages.js:246
+msgid "Memberships"
+msgstr ""
+
+#: includes/admin/class-memzu-admin.php:27
+#: resources/js/admin-app.js:29
+msgid "Forms & Pages"
+msgstr ""
+
+#: includes/admin/class-memzu-admin.php:28
+#: includes/admin/class-memzu-admin.php:301
+#: resources/js/admin-app.js:34
+#: resources/js/admin-app.js:35
+#: resources/js/admin-app.js:276
+#: resources/js/admin-app.js:279
+#: resources/js/admin-app.js:282
+#: resources/js/admin-app.js:285
+#: resources/js/admin-builder.js:763
+#: resources/js/admin-pages-2.js:749
+msgid "Settings"
+msgstr ""
+
+#: includes/admin/class-memzu-admin.php:57
+#: resources/js/admin-app.js:63
+msgid "Memzu"
+msgstr ""
+
+#: includes/admin/class-memzu-admin.php:58
+#: includes/admin/class-memzu-admin.php:73
+msgid "Form builder"
+msgstr ""
+
+#: includes/admin/class-memzu-admin.php:268
+#: includes/admin/class-memzu-admin.php:276
+msgid "Memzu needs JavaScript enabled."
+msgstr ""
+
+#: includes/admin/class-memzu-admin.php:312
+#: templates/account.php:33
+#: templates/account.php:198
+#: templates/invoice.php:65
+#: resources/js/admin-pages-2.js:552
+msgid "Membership"
+msgstr ""
+
+#. translators: %s: page purpose
+#: includes/admin/class-memzu-admin.php:354
+#, php-format
+msgid "Memzu %s"
+msgstr ""
+
+#: includes/admin/class-memzu-admin.php:371
+msgid "Who sees this item (Memzu)"
+msgstr ""
+
+#: includes/admin/class-memzu-admin.php:373
+#: includes/admin/class-memzu-metabox.php:49
+msgid "Everyone"
+msgstr ""
+
+#: includes/admin/class-memzu-admin.php:374
+#: includes/admin/class-memzu-metabox.php:50
+msgid "Logged-in members"
+msgstr ""
+
+#: includes/admin/class-memzu-admin.php:375
+msgid "Logged-out visitors"
+msgstr ""
+
+#: includes/admin/class-memzu-admin.php:376
+msgid "Members of plans…"
+msgstr ""
+
+#: includes/admin/class-memzu-metabox.php:33
+msgid "Memzu · Who can see this?"
+msgstr ""
+
+#: includes/admin/class-memzu-metabox.php:48
+msgid "Follow content access rules"
+msgstr ""
+
+#: includes/admin/class-memzu-metabox.php:51
+msgid "Members of specific plans"
+msgstr ""
+
+#: includes/admin/class-memzu-metabox.php:52
+msgid "Specific roles"
+msgstr ""
+
+#: includes/admin/class-memzu-metabox.php:53
+msgid "Logged-out visitors only"
+msgstr ""
+
+#: includes/admin/class-memzu-metabox.php:58
+msgid "Access"
+msgstr ""
+
+#. translators: %s: rule name
+#: includes/admin/class-memzu-metabox.php:66
+#, php-format
+msgid "Protected by the rule “%s”."
+msgstr ""
+
+#. translators: %s: rule name
+#: includes/admin/class-memzu-metabox.php:66
+msgid "Untitled"
+msgstr ""
+
+#: includes/admin/class-memzu-metabox.php:74
+msgid "Leave all unticked to allow any active plan."
+msgstr ""
+
+#: includes/admin/class-memzu-metabox.php:76
+msgid "Create a plan in Memzu → Plans first."
+msgstr ""
+
+#: includes/admin/class-memzu-metabox.php:96
+#: resources/js/admin-pages-2.js:434
+msgid "Visitors without access"
+msgstr ""
+
+#: includes/admin/class-memzu-metabox.php:98
+msgid "See a teaser and a join box"
+msgstr ""
+
+#: includes/admin/class-memzu-metabox.php:99
+#: resources/js/admin-pages-2.js:434
+msgid "Are redirected"
+msgstr ""
+
+#: includes/admin/class-memzu-metabox.php:103
+msgid "Redirect to (optional)"
+msgstr ""
+
+#: includes/admin/class-memzu-metabox.php:104
+msgid "Login or plans page"
+msgstr ""
+
+#: includes/admin/class-memzu-metabox.php:107
+msgid "Custom message (optional)"
+msgstr ""
+
+#: includes/class-memzu-account.php:56
+msgid "Asked to change their email address"
+msgstr ""
+
+#: includes/class-memzu-account.php:87
+msgid "Confirmed a new email address"
+msgstr ""
+
+#: includes/class-memzu-account.php:101
+msgid "Your session expired. Please reload the page."
+msgstr ""
+
+#: includes/class-memzu-account.php:105
+msgid "Please log in again."
+msgstr ""
+
+#: includes/class-memzu-account.php:148
+#: includes/class-memzu-fields.php:41
+msgid "Profile photo"
+msgstr ""
+
+#: includes/class-memzu-account.php:149
+#: includes/class-memzu-fields.php:36
+#: includes/class-memzu-forms.php:511
+#: includes/class-memzu-templates.php:67
+#: resources/js/admin-pages.js:513
+msgid "First name"
+msgstr ""
+
+#: includes/class-memzu-account.php:150
+#: includes/class-memzu-fields.php:37
+#: includes/class-memzu-forms.php:512
+#: includes/class-memzu-templates.php:68
+#: resources/js/admin-pages.js:515
+msgid "Last name"
+msgstr ""
+
+#: includes/class-memzu-account.php:151
+msgid "Public name"
+msgstr ""
+
+#: includes/class-memzu-account.php:152
+#: includes/class-memzu-fields.php:33
+#: includes/class-memzu-forms.php:496
+#: includes/class-memzu-forms.php:513
+#: includes/class-memzu-templates.php:101
+#: resources/js/admin-pages.js:518
+msgid "Email"
+msgstr ""
+
+#: includes/class-memzu-account.php:153
+#: includes/class-memzu-fields.php:40
+#: resources/js/admin-pages.js:721
+msgid "Bio"
+msgstr ""
+
+#: includes/class-memzu-account.php:204
+#: includes/class-memzu-rest.php:777
+msgid "Another account uses this email."
+msgstr ""
+
+#: includes/class-memzu-account.php:210
+#: includes/class-memzu-registration.php:159
+msgid "Please fix the highlighted fields."
+msgstr ""
+
+#: includes/class-memzu-account.php:213
+msgid "Profile saved."
+msgstr ""
+
+#. translators: %s: new email address
+#: includes/class-memzu-account.php:217
+#, php-format
+msgid "Profile saved. We sent a link to %s: your email changes when you open it."
+msgstr ""
+
+#: includes/class-memzu-account.php:225
+msgid "Updated their profile"
+msgstr ""
+
+#: includes/class-memzu-account.php:248
+msgid "Your current password is not correct."
+msgstr ""
+
+#: includes/class-memzu-account.php:248
+#: includes/class-memzu-account.php:325
+msgid "Not correct."
+msgstr ""
+
+#: includes/class-memzu-account.php:251
+#: includes/class-memzu-fields.php:458
+#: includes/class-memzu-login.php:422
+msgid "Please choose a stronger password."
+msgstr ""
+
+#: includes/class-memzu-account.php:251
+msgid "Too weak."
+msgstr ""
+
+#: includes/class-memzu-account.php:254
+#: includes/class-memzu-fields.php:469
+#: includes/class-memzu-frontend.php:114
+#: includes/class-memzu-login.php:425
+msgid "The passwords do not match."
+msgstr ""
+
+#: includes/class-memzu-account.php:254
+msgid "Does not match."
+msgstr ""
+
+#: includes/class-memzu-account.php:266
+msgid "Changed their password"
+msgstr ""
+
+#: includes/class-memzu-account.php:267
+msgid "Password updated."
+msgstr ""
+
+#: includes/class-memzu-account.php:278
+#: includes/class-memzu-rest.php:938
+msgid "Membership not found."
+msgstr ""
+
+#. translators: %s: date
+#: includes/class-memzu-account.php:286
+#, php-format
+msgid "Cancelled. You keep access until %s."
+msgstr ""
+
+#: includes/class-memzu-account.php:287
+msgid "Your membership was cancelled."
+msgstr ""
+
+#: includes/class-memzu-account.php:298
+msgid "Logged out other devices"
+msgstr ""
+
+#: includes/class-memzu-account.php:299
+msgid "All other devices were logged out."
+msgstr ""
+
+#: includes/class-memzu-account.php:315
+msgid "Check your email to confirm the export. We will send you a download link."
+msgstr ""
+
+#: includes/class-memzu-account.php:320
+msgid "Please contact us to remove this account."
+msgstr ""
+
+#: includes/class-memzu-account.php:325
+msgid "Your password is not correct."
+msgstr ""
+
+#: includes/class-memzu-account.php:340
+msgid "Your account was deleted. Goodbye!"
+msgstr ""
+
+#: includes/class-memzu-account.php:351
+msgid "Asked for their account to be deleted"
+msgstr ""
+
+#: includes/class-memzu-account.php:352
+msgid "Request received. Confirm it from your email and our team will remove your account."
+msgstr ""
+
+#: includes/class-memzu-blocks.php:34
+msgid "Memzu registration"
+msgstr ""
+
+#: includes/class-memzu-blocks.php:42
+msgid "Memzu login"
+msgstr ""
+
+#: includes/class-memzu-blocks.php:50
+msgid "Memzu account"
+msgstr ""
+
+#: includes/class-memzu-blocks.php:57
+msgid "Memzu pricing plans"
+msgstr ""
+
+#: includes/class-memzu-blocks.php:65
+msgid "Memzu checkout"
+msgstr ""
+
+#: includes/class-memzu-checkout.php:32
+msgid "Please log in first."
+msgstr ""
+
+#: includes/class-memzu-checkout.php:35
+msgid "Too many tries. Please wait a few minutes."
+msgstr ""
+
+#: includes/class-memzu-checkout.php:44
+msgid "This plan is not available."
+msgstr ""
+
+#: includes/class-memzu-checkout.php:47
+msgid "Please accept the terms to continue."
+msgstr ""
+
+#: includes/class-memzu-checkout.php:47
+#: resources/js/admin-builder.js:712
+msgid "Required"
+msgstr ""
+
+#: includes/class-memzu-checkout.php:84
+msgid "You already have this plan."
+msgstr ""
+
+#: includes/class-memzu-checkout.php:106
+msgid "Please choose a payment method."
+msgstr ""
+
+#: includes/class-memzu-checkout.php:242
+msgid "Choose your plan"
+msgstr ""
+
+#: includes/class-memzu-emails.php:64
+msgid "Welcome"
+msgstr ""
+
+#: includes/class-memzu-emails.php:65
+msgid "Sent after a new account is ready to use."
+msgstr ""
+
+#: includes/class-memzu-emails.php:66
+msgid "Welcome to {site_name}, {first_name}!"
+msgstr ""
+
+#: includes/class-memzu-emails.php:67
+msgid ""
+"Hi {first_name},\n"
+"\n"
+"Your account at {site_name} is ready. You can log in any time with your username <strong>{username}</strong>.\n"
+"\n"
+"{button:Go to my account|{account_url}}\n"
+"\n"
+"See you inside!"
+msgstr ""
+
+#: includes/class-memzu-emails.php:72
+msgid "Email verification"
+msgstr ""
+
+#: includes/class-memzu-emails.php:73
+msgid "Asks the new member to confirm their email address."
+msgstr ""
+
+#: includes/class-memzu-emails.php:74
+msgid "Confirm your email for {site_name}"
+msgstr ""
+
+#: includes/class-memzu-emails.php:75
+msgid ""
+"Hi {first_name},\n"
+"\n"
+"Please confirm that {user_email} is your email address. The link works for 48 hours.\n"
+"\n"
+"{button:Confirm my email|{verify_url}}\n"
+"\n"
+"If you did not create this account, you can ignore this email."
+msgstr ""
+
+#: includes/class-memzu-emails.php:80
+msgid "New email address"
+msgstr ""
+
+#: includes/class-memzu-emails.php:81
+msgid "Sent to the new address when a member changes their email. The address changes only after they confirm."
+msgstr ""
+
+#: includes/class-memzu-emails.php:82
+msgid "Confirm your new email for {site_name}"
+msgstr ""
+
+#: includes/class-memzu-emails.php:83
+msgid ""
+"Hi {first_name},\n"
+"\n"
+"You asked to use this address for your {site_name} account. The link works for 24 hours.\n"
+"\n"
+"{button:Confirm my new email|{confirm_url}}\n"
+"\n"
+"If you did not ask for this, ignore this email and nothing will change."
+msgstr ""
+
+#: includes/class-memzu-emails.php:88
+#: includes/class-memzu-users.php:40
+#: resources/js/admin-pages.js:324
+#: resources/js/admin-pages.js:640
+msgid "Awaiting approval"
+msgstr ""
+
+#: includes/class-memzu-emails.php:89
+msgid "Tells the member their account is waiting for review."
+msgstr ""
+
+#: includes/class-memzu-emails.php:90
+msgid "Your {site_name} account is under review"
+msgstr ""
+
+#: includes/class-memzu-emails.php:91
+msgid ""
+"Hi {first_name},\n"
+"\n"
+"Thanks for signing up. Our team reviews every new account and we will email you as soon as yours is approved."
+msgstr ""
+
+#: includes/class-memzu-emails.php:96
+msgid "Account approved"
+msgstr ""
+
+#: includes/class-memzu-emails.php:97
+msgid "Sent when an admin approves an account."
+msgstr ""
+
+#: includes/class-memzu-emails.php:98
+msgid "You are in! Your {site_name} account is approved"
+msgstr ""
+
+#: includes/class-memzu-emails.php:99
+msgid ""
+"Hi {first_name},\n"
+"\n"
+"Good news: your account has been approved.\n"
+"\n"
+"{button:Log in now|{login_url}}"
+msgstr ""
+
+#: includes/class-memzu-emails.php:104
+msgid "Account rejected"
+msgstr ""
+
+#: includes/class-memzu-emails.php:105
+msgid "Sent when an admin rejects an account."
+msgstr ""
+
+#: includes/class-memzu-emails.php:106
+msgid "About your {site_name} account"
+msgstr ""
+
+#: includes/class-memzu-emails.php:107
+msgid ""
+"Hi {first_name},\n"
+"\n"
+"Unfortunately we could not approve your account at this time. Reply to this email if you think this was a mistake."
+msgstr ""
+
+#: includes/class-memzu-emails.php:112
+msgid "Password reset"
+msgstr ""
+
+#: includes/class-memzu-emails.php:113
+msgid "Contains the link to choose a new password."
+msgstr ""
+
+#: includes/class-memzu-emails.php:114
+msgid "Reset your {site_name} password"
+msgstr ""
+
+#: includes/class-memzu-emails.php:115
+msgid ""
+"Hi {first_name},\n"
+"\n"
+"Someone asked to reset the password for {username}. If that was you, choose a new password here:\n"
+"\n"
+"{button:Choose a new password|{reset_url}}\n"
+"\n"
+"If it was not you, just ignore this email and nothing will change."
+msgstr ""
+
+#: includes/class-memzu-emails.php:120
+msgid "New member (admin)"
+msgstr ""
+
+#: includes/class-memzu-emails.php:121
+msgid "Tells the site admin about a new registration."
+msgstr ""
+
+#: includes/class-memzu-emails.php:122
+msgid "[{site_name}] New member: {display_name}"
+msgstr ""
+
+#: includes/class-memzu-emails.php:123
+msgid ""
+"A new member just joined.\n"
+"\n"
+"Name: {display_name}\n"
+"Email: {user_email}\n"
+"Status: {status}\n"
+"\n"
+"{button:Open in Memzu|{admin_member_url}}"
+msgstr ""
+
+#: includes/class-memzu-emails.php:128
+msgid "New payment (admin)"
+msgstr ""
+
+#: includes/class-memzu-emails.php:129
+msgid "Tells the site admin about a completed payment."
+msgstr ""
+
+#: includes/class-memzu-emails.php:130
+msgid "[{site_name}] Payment received: {amount}"
+msgstr ""
+
+#: includes/class-memzu-emails.php:131
+msgid ""
+"{display_name} paid {amount} for {plan_name} via {gateway}.\n"
+"\n"
+"Invoice: {invoice_number}"
+msgstr ""
+
+#: includes/class-memzu-emails.php:136
+msgid "Payment receipt"
+msgstr ""
+
+#: includes/class-memzu-emails.php:137
+msgid "Confirms a successful payment."
+msgstr ""
+
+#: includes/class-memzu-emails.php:138
+msgid "Receipt {invoice_number} from {site_name}"
+msgstr ""
+
+#: includes/class-memzu-emails.php:139
+msgid ""
+"Hi {first_name},\n"
+"\n"
+"Thanks for your payment of <strong>{amount}</strong> for {plan_name}.\n"
+"\n"
+"Invoice: {invoice_number}\n"
+"Date: {date}\n"
+"\n"
+"{button:View invoice|{invoice_url}}"
+msgstr ""
+
+#: includes/class-memzu-emails.php:144
+msgid "Membership activated"
+msgstr ""
+
+#: includes/class-memzu-emails.php:145
+msgid "Sent when a membership becomes active."
+msgstr ""
+
+#: includes/class-memzu-emails.php:146
+msgid "Your {plan_name} membership is active"
+msgstr ""
+
+#: includes/class-memzu-emails.php:147
+msgid ""
+"Hi {first_name},\n"
+"\n"
+"Your <strong>{plan_name}</strong> membership is now active. {expiry_sentence}\n"
+"\n"
+"{button:Explore your membership|{account_url}}"
+msgstr ""
+
+#: includes/class-memzu-emails.php:152
+msgid "Membership expiring soon"
+msgstr ""
+
+#: includes/class-memzu-emails.php:153
+msgid "Reminder sent before a membership ends."
+msgstr ""
+
+#: includes/class-memzu-emails.php:154
+msgid "Your {plan_name} membership ends on {expires_at}"
+msgstr ""
+
+#: includes/class-memzu-emails.php:155
+msgid ""
+"Hi {first_name},\n"
+"\n"
+"A quick reminder that your {plan_name} membership ends on <strong>{expires_at}</strong>. Renew now to keep your access.\n"
+"\n"
+"{button:Renew membership|{renew_url}}"
+msgstr ""
+
+#: includes/class-memzu-emails.php:160
+msgid "Membership expired"
+msgstr ""
+
+#: includes/class-memzu-emails.php:161
+msgid "Sent when a membership has ended."
+msgstr ""
+
+#: includes/class-memzu-emails.php:162
+msgid "Your {plan_name} membership has ended"
+msgstr ""
+
+#: includes/class-memzu-emails.php:163
+msgid ""
+"Hi {first_name},\n"
+"\n"
+"Your {plan_name} membership has ended. We would love to have you back.\n"
+"\n"
+"{button:Renew membership|{renew_url}}"
+msgstr ""
+
+#: includes/class-memzu-emails.php:168
+msgid "Membership cancelled"
+msgstr ""
+
+#: includes/class-memzu-emails.php:169
+msgid "Confirms a cancellation."
+msgstr ""
+
+#: includes/class-memzu-emails.php:170
+msgid "Your {plan_name} membership was cancelled"
+msgstr ""
+
+#: includes/class-memzu-emails.php:171
+msgid ""
+"Hi {first_name},\n"
+"\n"
+"Your {plan_name} membership has been cancelled. {expiry_sentence}"
+msgstr ""
+
+#: includes/class-memzu-emails.php:190
+msgid "Site title"
+msgstr ""
+
+#: includes/class-memzu-emails.php:191
+msgid "Site address"
+msgstr ""
+
+#: includes/class-memzu-emails.php:192
+msgid "Member first name"
+msgstr ""
+
+#: includes/class-memzu-emails.php:193
+msgid "Member last name"
+msgstr ""
+
+#: includes/class-memzu-emails.php:194
+msgid "Member display name"
+msgstr ""
+
+#: includes/class-memzu-emails.php:195
+#: includes/class-memzu-fields.php:32
+msgid "Username"
+msgstr ""
+
+#: includes/class-memzu-emails.php:196
+msgid "Member email"
+msgstr ""
+
+#: includes/class-memzu-emails.php:197
+#: resources/js/admin-sitepages.js:14
+#: resources/js/admin-templates.js:619
+msgid "Login page"
+msgstr ""
+
+#: includes/class-memzu-emails.php:198
+#: resources/js/admin-builder.js:822
+#: resources/js/admin-pages-2.js:978
+#: resources/js/admin-sitepages.js:16
+msgid "Account page"
+msgstr ""
+
+#: includes/class-memzu-emails.php:199
+msgid "Email confirmation link"
+msgstr ""
+
+#: includes/class-memzu-emails.php:200
+msgid "New email confirmation link"
+msgstr ""
+
+#: includes/class-memzu-emails.php:201
+msgid "Password reset link"
+msgstr ""
+
+#: includes/class-memzu-emails.php:202
+#: resources/js/admin-pages.js:1205
+msgid "Plan name"
+msgstr ""
+
+#: includes/class-memzu-emails.php:203
+msgid "Payment amount"
+msgstr ""
+
+#: includes/class-memzu-emails.php:204
+msgid "Invoice number"
+msgstr ""
+
+#: includes/class-memzu-emails.php:205
+msgid "Invoice link"
+msgstr ""
+
+#: includes/class-memzu-emails.php:206
+msgid "Membership end date"
+msgstr ""
+
+#: includes/class-memzu-emails.php:207
+msgid "Renewal link"
+msgstr ""
+
+#: includes/class-memzu-emails.php:208
+msgid "Today"
+msgstr ""
+
+#: includes/class-memzu-emails.php:209
+msgid "A brand-colored button"
+msgstr ""
+
+#: includes/class-memzu-emails.php:298
+msgid "It renews automatically every month."
+msgstr ""
+
+#: includes/class-memzu-emails.php:302
+#: includes/class-memzu-users.php:39
+#: resources/js/admin-core.js:679
+#: resources/js/admin-pages.js:323
+#: resources/js/admin-pages.js:639
+msgid "Approved"
+msgstr ""
+
+#: includes/class-memzu-fields.php:34
+#: includes/class-memzu-fields.php:45
+#: includes/class-memzu-forms.php:480
+#: includes/class-memzu-forms.php:497
+#: includes/class-memzu-forms.php:514
+#: includes/class-memzu-templates.php:48
+#: includes/class-memzu-templates.php:89
+#: includes/class-memzu-templates.php:102
+#: includes/class-memzu-templates.php:134
+#: includes/class-memzu-templates.php:155
+msgid "Password"
+msgstr ""
+
+#: includes/class-memzu-fields.php:35
+msgid "Confirm password"
+msgstr ""
+
+#: includes/class-memzu-fields.php:38
+msgid "Display name"
+msgstr ""
+
+#: includes/class-memzu-fields.php:39
+#: resources/js/admin-pages.js:715
+msgid "Website"
+msgstr ""
+
+#: includes/class-memzu-fields.php:42
+msgid "Membership plan"
+msgstr ""
+
+#: includes/class-memzu-fields.php:44
+#: includes/class-memzu-forms.php:479
+#: templates/lost-password.php:23
+#: resources/js/admin-pages-2.js:957
+msgid "Username or email"
+msgstr ""
+
+#: includes/class-memzu-fields.php:47
+msgid "Short text"
+msgstr ""
+
+#: includes/class-memzu-fields.php:48
+msgid "Paragraph"
+msgstr ""
+
+#: includes/class-memzu-fields.php:49
+#: resources/js/admin-builder.js:153
+#: resources/js/admin-templates.js:489
+msgid "Phone"
+msgstr ""
+
+#: includes/class-memzu-fields.php:216
+#: includes/class-memzu-frontend.php:122
+#: templates/account.php:313
+#: templates/reset-password.php:35
+msgid "Show password"
+msgstr ""
+
+#: includes/class-memzu-fields.php:216
+#: includes/class-memzu-frontend.php:123
+msgid "Hide password"
+msgstr ""
+
+#: includes/class-memzu-fields.php:262
+#: resources/js/form-render.js:149
+msgid "Choose a file"
+msgstr ""
+
+#: includes/class-memzu-fields.php:262
+#: resources/js/form-render.js:149
+msgid "or drag it here"
+msgstr ""
+
+#. translators: %s: size
+#: includes/class-memzu-fields.php:262
+#, php-format
+msgid "Up to %s"
+msgstr ""
+
+#: includes/class-memzu-fields.php:295
+msgid "Usernames cannot be changed."
+msgstr ""
+
+#: includes/class-memzu-fields.php:311
+#: resources/js/form-render.js:109
+msgid "At least 8 characters"
+msgstr ""
+
+#: includes/class-memzu-fields.php:312
+#: resources/js/form-render.js:110
+msgid "Upper and lower case letters"
+msgstr ""
+
+#: includes/class-memzu-fields.php:313
+#: resources/js/form-render.js:111
+msgid "A number or symbol"
+msgstr ""
+
+#: includes/class-memzu-fields.php:424
+msgid "Please choose a file."
+msgstr ""
+
+#: includes/class-memzu-fields.php:430
+#: includes/class-memzu-frontend.php:112
+#: includes/class-memzu-login.php:389
+msgid "This field is required."
+msgstr ""
+
+#: includes/class-memzu-fields.php:443
+#: includes/class-memzu-frontend.php:113
+#: includes/class-memzu-rest.php:643
+msgid "Please enter a valid email address."
+msgstr ""
+
+#: includes/class-memzu-fields.php:449
+msgid "Use at least 3 letters, numbers, dots, dashes or underscores."
+msgstr ""
+
+#: includes/class-memzu-fields.php:451
+msgid "This username is not allowed."
+msgstr ""
+
+#: includes/class-memzu-fields.php:456
+#: includes/class-memzu-login.php:419
+msgid "Use at least 8 characters."
+msgstr ""
+
+#: includes/class-memzu-fields.php:475
+msgid "Please enter a valid link."
+msgstr ""
+
+#: includes/class-memzu-fields.php:480
+msgid "Please enter a valid phone number."
+msgstr ""
+
+#: includes/class-memzu-fields.php:486
+msgid "Please choose a plan."
+msgstr ""
+
+#. translators: %d: characters
+#: includes/class-memzu-fields.php:494
+#, php-format
+msgid "Please keep it under %d characters."
+msgstr ""
+
+#: includes/class-memzu-fields.php:497
+msgid "This text is too long."
+msgstr ""
+
+#: includes/class-memzu-fields.php:615
+msgid "No file received."
+msgstr ""
+
+#. translators: %s: size
+#: includes/class-memzu-fields.php:621
+#, php-format
+msgid "The file is larger than %s."
+msgstr ""
+
+#: includes/class-memzu-forms.php:35
+msgid "Memzu forms"
+msgstr ""
+
+#: includes/class-memzu-forms.php:479
+#: includes/class-memzu-forms.php:513
+msgid "you@example.com"
+msgstr ""
+
+#: includes/class-memzu-forms.php:483
+#: includes/class-memzu-frontend.php:358
+#: resources/js/form-render.js:343
+msgid "Welcome back"
+msgstr ""
+
+#: includes/class-memzu-forms.php:484
+msgid "Log in to continue to your account."
+msgstr ""
+
+#: includes/class-memzu-forms.php:485
+#: includes/class-memzu-frontend.php:483
+#: includes/class-memzu-frontend.php:496
+#: includes/class-memzu-install.php:214
+#: includes/class-memzu-placement.php:47
+#: includes/class-memzu-templates.php:139
+#: templates/locked.php:84
+#: resources/js/admin-builder.js:794
+#: resources/js/form-render.js:405
+#: resources/js/form-render.js:427
+msgid "Log in"
+msgstr ""
+
+#: includes/class-memzu-forms.php:500
+#: includes/class-memzu-forms.php:517
+#: includes/class-memzu-frontend.php:358
+#: includes/class-memzu-templates.php:106
+#: resources/js/form-render.js:343
+msgid "Create your account"
+msgstr ""
+
+#: includes/class-memzu-forms.php:501
+#: resources/js/admin-builder.js:1371
+#: resources/js/admin-builder.js:1375
+#: resources/js/admin-pages-2.js:275
+#: resources/js/admin-templates.js:61
+msgid "Sign up"
+msgstr ""
+
+#: includes/class-memzu-forms.php:518
+msgid "It takes less than a minute."
+msgstr ""
+
+#: includes/class-memzu-forms.php:519
+#: includes/class-memzu-frontend.php:483
+#: includes/class-memzu-install.php:215
+#: includes/class-memzu-placement.php:48
+#: includes/class-memzu-templates.php:108
+#: templates/checkout.php:83
+#: templates/locked.php:86
+#: resources/js/admin-builder.js:794
+#: resources/js/form-render.js:405
+msgid "Create account"
+msgstr ""
+
+#: includes/class-memzu-frontend.php:106
+msgid "Too weak"
+msgstr ""
+
+#: includes/class-memzu-frontend.php:107
+#: resources/js/admin-pages-2.js:941
+msgid "Weak"
+msgstr ""
+
+#: includes/class-memzu-frontend.php:108
+msgid "Okay"
+msgstr ""
+
+#: includes/class-memzu-frontend.php:109
+#: resources/js/admin-pages-2.js:941
+msgid "Strong"
+msgstr ""
+
+#: includes/class-memzu-frontend.php:110
+#: resources/js/admin-pages-2.js:941
+msgid "Excellent"
+msgstr ""
+
+#: includes/class-memzu-frontend.php:115
+msgid "Already taken"
+msgstr ""
+
+#: includes/class-memzu-frontend.php:116
+msgid "Available"
+msgstr ""
+
+#: includes/class-memzu-frontend.php:117
+msgid "This email already has an account"
+msgstr ""
+
+#: includes/class-memzu-frontend.php:118
+msgid "Try:"
+msgstr ""
+
+#: includes/class-memzu-frontend.php:119
+msgid "Connection problem. Please try again."
+msgstr ""
+
+#: includes/class-memzu-frontend.php:120
+msgid "Working…"
+msgstr ""
+
+#: includes/class-memzu-frontend.php:121
+msgid "This file is too large."
+msgstr ""
+
+#: includes/class-memzu-frontend.php:124
+msgid "Are you sure?"
+msgstr ""
+
+#: includes/class-memzu-frontend.php:125
+msgid "Caps Lock is on"
+msgstr ""
+
+#: includes/class-memzu-frontend.php:126
+msgid "Copied"
+msgstr ""
+
+#: includes/class-memzu-frontend.php:326
+msgid "Memzu: this form is a draft, so visitors do not see it. Open it in Memzu → Forms and save it to publish."
+msgstr ""
+
+#: includes/class-memzu-frontend.php:329
+msgid "Memzu: this form no longer exists. Pick another one in the shortcode."
+msgstr ""
+
+#. translators: 1: plan, 2: price
+#: includes/class-memzu-frontend.php:416
+#, php-format
+msgid "Joining %1$s · %2$s"
+msgstr ""
+
+#: includes/class-memzu-frontend.php:455
+#: resources/js/form-render.js:399
+msgid "Keep me logged in"
+msgstr ""
+
+#: includes/class-memzu-frontend.php:458
+#: resources/js/form-render.js:400
+msgid "Forgot password?"
+msgstr ""
+
+#: includes/class-memzu-frontend.php:493
+#: resources/js/form-render.js:425
+msgid "New here?"
+msgstr ""
+
+#: includes/class-memzu-frontend.php:493
+#: resources/js/form-render.js:425
+msgid "Create an account"
+msgstr ""
+
+#: includes/class-memzu-frontend.php:496
+#: resources/js/form-render.js:427
+msgid "Already a member?"
+msgstr ""
+
+#: includes/class-memzu-frontend.php:581
+msgid "5 out of 5 stars"
+msgstr ""
+
+#: includes/class-memzu-frontend.php:671
+msgid "Your email is confirmed. You can log in now."
+msgstr ""
+
+#: includes/class-memzu-frontend.php:672
+msgid "Email confirmed! Your account is now waiting for approval."
+msgstr ""
+
+#: includes/class-memzu-frontend.php:673
+msgid "That confirmation link is invalid or expired. Log in to get a new one."
+msgstr ""
+
+#: includes/class-memzu-frontend.php:674
+msgid "Password changed. Log in with your new password."
+msgstr ""
+
+#: includes/class-memzu-frontend.php:712
+msgid "Registration is closed at the moment."
+msgstr ""
+
+#: includes/class-memzu-frontend.php:849
+#: templates/account.php:62
+#: templates/logged-in.php:21
+msgid "Log out"
+msgstr ""
+
+#: includes/class-memzu-install.php:196
+#: includes/class-memzu-rest.php:1184
+#: includes/class-memzu-rest.php:1185
+msgid "Registration form"
+msgstr ""
+
+#: includes/class-memzu-install.php:196
+#: includes/class-memzu-rest.php:1183
+#: resources/js/admin-templates.js:161
+#: resources/js/admin-templates.js:478
+msgid "Login form"
+msgstr ""
+
+#: includes/class-memzu-install.php:216
+#: includes/class-memzu-placement.php:49
+msgid "My account"
+msgstr ""
+
+#: includes/class-memzu-install.php:217
+#: includes/class-memzu-placement.php:50
+msgid "Membership plans"
+msgstr ""
+
+#: includes/class-memzu-install.php:218
+#: includes/class-memzu-placement.php:51
+msgid "Checkout"
+msgstr ""
+
+#: includes/class-memzu-install.php:258
+msgid "Community"
+msgstr ""
+
+#: includes/class-memzu-install.php:259
+msgid "Free access to the member area and community."
+msgstr ""
+
+#: includes/class-memzu-install.php:261
+#: includes/class-memzu-privacy.php:82
+msgid "Member profile"
+msgstr ""
+
+#: includes/class-memzu-install.php:261
+msgid "Members-only posts"
+msgstr ""
+
+#: includes/class-memzu-install.php:261
+msgid "Member account page"
+msgstr ""
+
+#: includes/class-memzu-install.php:267
+#: resources/js/form-render.js:66
+msgid "Premium"
+msgstr ""
+
+#: includes/class-memzu-install.php:268
+msgid "Everything in Community plus premium content, for one year."
+msgstr ""
+
+#: includes/class-memzu-install.php:274
+msgid "Everything in Community"
+msgstr ""
+
+#: includes/class-memzu-install.php:274
+msgid "Premium articles"
+msgstr ""
+
+#: includes/class-memzu-install.php:274
+msgid "Priority support"
+msgstr ""
+
+#. translators: %d: minutes
+#: includes/class-memzu-login.php:61
+#, php-format
+msgid "Too many failed attempts. Try again in %d minute."
+msgid_plural "Too many failed attempts. Try again in %d minutes."
+msgstr[0] ""
+msgstr[1] ""
+
+#: includes/class-memzu-login.php:89
+msgid "Login locked after too many failed attempts"
+msgstr ""
+
+#: includes/class-memzu-login.php:122
+#: includes/class-memzu-registration.php:100
+msgid "Your session expired. Please try again."
+msgstr ""
+
+#: includes/class-memzu-login.php:130
+#: includes/class-memzu-registration.php:111
+msgid "This form is not available."
+msgstr ""
+
+#: includes/class-memzu-login.php:136
+#: includes/class-memzu-login.php:196
+msgid "The login details are not correct."
+msgstr ""
+
+#: includes/class-memzu-login.php:158
+#: includes/class-memzu-login.php:389
+msgid "Please enter your username or email."
+msgstr ""
+
+#: includes/class-memzu-login.php:161
+msgid "Please enter your password."
+msgstr ""
+
+#: includes/class-memzu-login.php:172
+msgid "Please fill in both fields."
+msgstr ""
+
+#: includes/class-memzu-login.php:178
+msgid "Please log in with your username."
+msgstr ""
+
+#: includes/class-memzu-login.php:178
+msgid "Use your username here."
+msgstr ""
+
+#: includes/class-memzu-login.php:183
+msgid "Please log in with your email address."
+msgstr ""
+
+#: includes/class-memzu-login.php:183
+msgid "Use your email here."
+msgstr ""
+
+#. translators: %d: attempts
+#: includes/class-memzu-login.php:206
+#, php-format
+msgid "%d attempt left before a short lockout."
+msgid_plural "%d attempts left before a short lockout."
+msgstr[0] ""
+msgstr[1] ""
+
+#. translators: %s: name
+#: includes/class-memzu-login.php:238
+#, php-format
+msgid "Welcome back, %s!"
+msgstr ""
+
+#: includes/class-memzu-login.php:396
+msgid "Asked for a password reset link"
+msgstr ""
+
+#: includes/class-memzu-login.php:399
+msgid "If an account matches, a reset link is on its way. Check your inbox."
+msgstr ""
+
+#: includes/class-memzu-login.php:416
+msgid "This reset link has expired. Please ask for a new one."
+msgstr ""
+
+#: includes/class-memzu-login.php:429
+msgid "Reset their password"
+msgstr ""
+
+#: includes/class-memzu-login.php:433
+msgid "Your password was changed. You can log in now."
+msgstr ""
+
+#: includes/class-memzu-memberships.php:41
+#: resources/js/admin-core.js:684
+msgid "Active"
+msgstr ""
+
+#: includes/class-memzu-memberships.php:42
+#: includes/class-memzu-payments.php:60
+#: resources/js/admin-core.js:680
+#: resources/js/admin-pages-2.js:33
+#: resources/js/admin-pages-2.js:68
+msgid "Pending"
+msgstr ""
+
+#: includes/class-memzu-memberships.php:43
+#: includes/class-memzu-memberships.php:423
+#: includes/class-memzu-payments.php:64
+#: resources/js/admin-core.js:685
+msgid "Cancelled"
+msgstr ""
+
+#: includes/class-memzu-memberships.php:44
+#: resources/js/admin-core.js:686
+msgid "Expired"
+msgstr ""
+
+#: includes/class-memzu-memberships.php:85
+msgid "Replaced by a new plan"
+msgstr ""
+
+#: includes/class-memzu-memberships.php:158
+msgid "Deleted plan"
+msgstr ""
+
+#. translators: %s: plan
+#: includes/class-memzu-memberships.php:261
+#, php-format
+msgid "Started signing up for %s"
+msgstr ""
+
+#. translators: %s: date
+#: includes/class-memzu-memberships.php:354
+#, php-format
+msgid "It is valid until %s."
+msgstr ""
+
+#: includes/class-memzu-memberships.php:355
+msgid "It never expires."
+msgstr ""
+
+#. translators: %s: plan
+#: includes/class-memzu-memberships.php:380
+#, php-format
+msgid "%s membership renewed"
+msgstr ""
+
+#. translators: %s: plan
+#: includes/class-memzu-memberships.php:380
+#, php-format
+msgid "%s membership activated"
+msgstr ""
+
+#. translators: %s: date
+#: includes/class-memzu-memberships.php:440
+#, php-format
+msgid "You keep access until %s."
+msgstr ""
+
+#. translators: %s: plan
+#: includes/class-memzu-memberships.php:444
+#, php-format
+msgid "%s membership cancelled"
+msgstr ""
+
+#. translators: %s: plan
+#: includes/class-memzu-memberships.php:479
+#, php-format
+msgid "%s membership ended"
+msgstr ""
+
+#: includes/class-memzu-payments.php:61
+#: resources/js/admin-core.js:687
+#: resources/js/admin-pages-2.js:32
+#: resources/js/admin-pages-2.js:161
+msgid "Paid"
+msgstr ""
+
+#: includes/class-memzu-payments.php:62
+#: resources/js/admin-core.js:688
+#: resources/js/admin-pages-2.js:35
+#: resources/js/admin-pages-2.js:70
+msgid "Failed"
+msgstr ""
+
+#: includes/class-memzu-payments.php:63
+#: resources/js/admin-core.js:689
+#: resources/js/admin-pages-2.js:34
+#: resources/js/admin-pages-2.js:69
+msgid "Refunded"
+msgstr ""
+
+#: includes/class-memzu-payments.php:268
+#: resources/js/admin-pages-2.js:41
+msgid "Manual"
+msgstr ""
+
+#: includes/class-memzu-payments.php:269
+#: includes/class-memzu-plans.php:259
+#: templates/plans.php:32
+#: resources/js/admin-pages-2.js:41
+#: resources/js/admin-pages.js:1101
+#: resources/js/admin-pages.js:1207
+#: resources/js/form-render.js:65
+#: resources/js/upsell.js:251
+msgid "Free"
+msgstr ""
+
+#. translators: 1: amount, 2: plan
+#: includes/class-memzu-payments.php:338
+#, php-format
+msgid "Paid %1$s for %2$s"
+msgstr ""
+
+#: includes/class-memzu-payments.php:355
+msgid "Payment failed"
+msgstr ""
+
+#: includes/class-memzu-payments.php:368
+msgid "Only paid payments can be refunded."
+msgstr ""
+
+#. translators: %s: amount
+#: includes/class-memzu-payments.php:381
+#, php-format
+msgid "Refunded %s"
+msgstr ""
+
+#: includes/class-memzu-payments.php:504
+msgid "This invoice link has expired. Open it again from your account."
+msgstr ""
+
+#: includes/class-memzu-payments.php:509
+msgid "You cannot view this invoice."
+msgstr ""
+
+#: includes/class-memzu-placement.php:115
+msgid "You cannot edit this page."
+msgstr ""
+
+#: includes/class-memzu-placement.php:160
+msgid "You cannot create pages."
+msgstr ""
+
+#: includes/class-memzu-plans.php:152
+#: resources/js/admin-pages.js:1199
+msgid "forever"
+msgstr ""
+
+#. translators: %s: duration
+#: includes/class-memzu-plans.php:154
+#, php-format
+msgid "for %s"
+msgstr ""
+
+#: includes/class-memzu-plans.php:155
+#: resources/js/admin-pages.js:1199
+msgid "one-time, lifetime access"
+msgstr ""
+
+#: includes/class-memzu-plans.php:158
+#: templates/checkout.php:139
+#: resources/js/admin-pages.js:1202
+msgid "Join for free"
+msgstr ""
+
+#: includes/class-memzu-plans.php:158
+#: resources/js/admin-pages.js:1202
+msgid "Get started"
+msgstr ""
+
+#: includes/class-memzu-plans.php:215
+msgid "lifetime"
+msgstr ""
+
+#. translators: %d: number of days
+#: includes/class-memzu-plans.php:239
+#, php-format
+msgid "%d day"
+msgid_plural "%d days"
+msgstr[0] ""
+msgstr[1] ""
+
+#. translators: %d: number of weeks
+#: includes/class-memzu-plans.php:241
+#, php-format
+msgid "%d week"
+msgid_plural "%d weeks"
+msgstr[0] ""
+msgstr[1] ""
+
+#. translators: %d: number of months
+#: includes/class-memzu-plans.php:243
+#, php-format
+msgid "%d month"
+msgid_plural "%d months"
+msgstr[0] ""
+msgstr[1] ""
+
+#. translators: %d: number of years
+#: includes/class-memzu-plans.php:245
+#, php-format
+msgid "%d year"
+msgid_plural "%d years"
+msgstr[0] ""
+msgstr[1] ""
+
+#. translators: 1: price, 2: duration
+#: includes/class-memzu-plans.php:262
+#, php-format
+msgid "%1$s for %2$s"
+msgstr ""
+
+#. translators: %s: price
+#: includes/class-memzu-plans.php:265
+#, php-format
+msgid "%s once"
+msgstr ""
+
+#: includes/class-memzu-plans.php:318
+msgid "Untitled plan"
+msgstr ""
+
+#: includes/class-memzu-privacy.php:34
+#: includes/class-memzu-privacy.php:48
+msgid "Memzu membership data"
+msgstr ""
+
+#: includes/class-memzu-privacy.php:93
+#: templates/account.php:119
+#: templates/account.php:283
+#: resources/js/admin-pages-2.js:115
+#: resources/js/admin-pages.js:429
+#: resources/js/admin-pages.js:478
+#: resources/js/admin-pages.js:527
+#: resources/js/admin-pages.js:820
+msgid "Plan"
+msgstr ""
+
+#: includes/class-memzu-privacy.php:94
+#: includes/class-memzu-privacy.php:109
+#: templates/account.php:283
+#: resources/js/admin-pages-2.js:115
+#: resources/js/admin-pages-2.js:154
+#: resources/js/admin-pages.js:428
+msgid "Status"
+msgstr ""
+
+#: includes/class-memzu-privacy.php:95
+#: templates/account.php:230
+#: resources/js/admin-pages.js:808
+msgid "Started"
+msgstr ""
+
+#: includes/class-memzu-privacy.php:96
+#: templates/account.php:232
+#: resources/js/admin-pages.js:808
+msgid "Ends"
+msgstr ""
+
+#: includes/class-memzu-privacy.php:104
+#: templates/account.php:34
+#: templates/account.php:275
+#: resources/js/admin-app.js:27
+#: resources/js/admin-app.js:373
+#: resources/js/admin-pages-2.js:47
+#: resources/js/admin-pages-2.js:758
+#: resources/js/admin-pages.js:247
+msgid "Payments"
+msgstr ""
+
+#: includes/class-memzu-privacy.php:107
+#: templates/account.php:283
+#: templates/account.php:293
+#: templates/checkout-done.php:39
+#: templates/invoice.php:43
+#: resources/js/admin-pages-2.js:115
+#: resources/js/admin-pages-2.js:200
+#: resources/js/admin-pages.js:742
+msgid "Invoice"
+msgstr ""
+
+#: includes/class-memzu-privacy.php:108
+#: templates/account.php:283
+#: templates/invoice.php:63
+#: resources/js/admin-pages-2.js:115
+#: resources/js/admin-pages-2.js:153
+msgid "Amount"
+msgstr ""
+
+#: includes/class-memzu-privacy.php:110
+#: templates/account.php:283
+#: templates/invoice.php:54
+#: resources/js/admin-pages-2.js:115
+msgid "Date"
+msgstr ""
+
+#: includes/class-memzu-privacy.php:149
+msgid "Payment records are kept for tax and accounting."
+msgstr ""
+
+#: includes/class-memzu-privacy.php:161
+msgid "When you register, we store the details you enter in the registration form, your membership history and your payments. You can download your data or ask us to delete your account from your account page."
+msgstr ""
+
+#: includes/class-memzu-privacy.php:162
+msgid "Payments are processed by the payment provider you choose at checkout (for example PayPal). We send it the plan, the amount and an invoice number; card details never touch our site."
+msgstr ""
+
+#: includes/class-memzu-registration.php:51
+msgid "That was a little too fast. Please wait a moment and try again."
+msgstr ""
+
+#: includes/class-memzu-registration.php:55
+msgid "Too many attempts. Please wait a few minutes."
+msgstr ""
+
+#: includes/class-memzu-registration.php:103
+msgid "You are already logged in."
+msgstr ""
+
+#: includes/class-memzu-registration.php:106
+msgid "Registration is currently closed."
+msgstr ""
+
+#: includes/class-memzu-registration.php:117
+msgid "Thanks for signing up!"
+msgstr ""
+
+#: includes/class-memzu-registration.php:133
+msgid "This form has no email field. Please contact the site owner."
+msgstr ""
+
+#: includes/class-memzu-registration.php:139
+msgid "An account with this email already exists. Try logging in instead."
+msgstr ""
+
+#: includes/class-memzu-registration.php:144
+msgid "This username is taken. Try another one."
+msgstr ""
+
+#. translators: %s: form title
+#: includes/class-memzu-registration.php:239
+#, php-format
+msgid "Signed up with “%s”"
+msgstr ""
+
+#: includes/class-memzu-registration.php:268
+msgid "Your account is ready! We emailed you a link to set your password."
+msgstr ""
+
+#: includes/class-memzu-registration.php:268
+#: resources/js/admin-builder.js:800
+msgid "Your account is ready. Welcome aboard!"
+msgstr ""
+
+#: includes/class-memzu-registration.php:269
+msgid "Almost there! We sent a confirmation link to your inbox."
+msgstr ""
+
+#: includes/class-memzu-registration.php:270
+msgid "Thanks! Your account is waiting for approval. We will email you soon."
+msgstr ""
+
+#: includes/class-memzu-registration.php:394
+msgid "Confirmed their email address"
+msgstr ""
+
+#: includes/class-memzu-registration.php:464
+msgid "If that account needs confirming, a new link is on its way."
+msgstr ""
+
+#: includes/class-memzu-rest.php:47
+msgid "You are not allowed to change this member."
+msgstr ""
+
+#: includes/class-memzu-rest.php:270
+msgid "Member pages are published"
+msgstr ""
+
+#: includes/class-memzu-rest.php:276
+msgid "Make the signup form yours"
+msgstr ""
+
+#: includes/class-memzu-rest.php:282
+msgid "Create a paid plan"
+msgstr ""
+
+#: includes/class-memzu-rest.php:288
+msgid "Connect a payment method"
+msgstr ""
+
+#: includes/class-memzu-rest.php:294
+msgid "Protect your first content"
+msgstr ""
+
+#: includes/class-memzu-rest.php:459
+#: includes/class-memzu-rest.php:587
+#: includes/class-memzu-rest.php:872
+msgid "You are not allowed to see members."
+msgstr ""
+
+#: includes/class-memzu-rest.php:584
+#: includes/class-memzu-rest.php:692
+msgid "Member not found."
+msgstr ""
+
+#: includes/class-memzu-rest.php:638
+msgid "You are not allowed to add members."
+msgstr ""
+
+#: includes/class-memzu-rest.php:646
+msgid "A member with this email already exists."
+msgstr ""
+
+#: includes/class-memzu-rest.php:652
+msgid "This username is taken."
+msgstr ""
+
+#: includes/class-memzu-rest.php:679
+msgid "Added by an admin"
+msgstr ""
+
+#: includes/class-memzu-rest.php:702
+msgid "Administrators are always approved."
+msgstr ""
+
+#. translators: %s: role
+#: includes/class-memzu-rest.php:717
+#, php-format
+msgid "Role changed to %s"
+msgstr ""
+
+#: includes/class-memzu-rest.php:795
+msgid "This member cannot be deleted here."
+msgstr ""
+
+#: includes/class-memzu-rest.php:918
+msgid "Choose a plan."
+msgstr ""
+
+#: includes/class-memzu-rest.php:951
+msgid "Ended by an admin"
+msgstr ""
+
+#. translators: 1: plan, 2: days
+#: includes/class-memzu-rest.php:968
+#, php-format
+msgid "%1$s extended by %2$d days"
+msgstr ""
+
+#: includes/class-memzu-rest.php:1072
+msgid "Payment not found."
+msgstr ""
+
+#: includes/class-memzu-rest.php:1135
+#: includes/class-memzu-rest.php:1206
+#: includes/class-memzu-rest.php:1258
+#: includes/class-memzu-rest.php:1274
+#: includes/class-memzu-rest.php:1385
+msgid "Form not found."
+msgstr ""
+
+#: includes/class-memzu-rest.php:1235
+msgid "Make another form the default before deleting this one."
+msgstr ""
+
+#. translators: %s: form title
+#: includes/class-memzu-rest.php:1277
+#, php-format
+msgid "%s (copy)"
+msgstr ""
+
+#: includes/class-memzu-rest.php:1336
+msgid "Choose a page."
+msgstr ""
+
+#: includes/class-memzu-rest.php:1355
+msgid "Choose a form of the right type."
+msgstr ""
+
+#: includes/class-memzu-rest.php:1560
+msgid "Unknown payment method."
+msgstr ""
+
+#: includes/class-memzu-restrict.php:381
+msgid "This content is for members. Read it on the website."
+msgstr ""
+
+#: includes/class-memzu-templates.php:47
+#: includes/class-memzu-templates.php:88
+msgid "Email or username"
+msgstr ""
+
+#: includes/class-memzu-templates.php:76
+msgid "Essential"
+msgstr ""
+
+#: includes/class-memzu-templates.php:79
+msgid "A calm, neutral card that fits any website and any theme. The safe choice when you are not sure."
+msgstr ""
+
+#: includes/class-memzu-templates.php:92
+msgid "Sign in to your account"
+msgstr ""
+
+#: includes/class-memzu-templates.php:93
+msgid "Welcome back. Please enter your details."
+msgstr ""
+
+#: includes/class-memzu-templates.php:94
+msgid "Sign in"
+msgstr ""
+
+#: includes/class-memzu-templates.php:107
+msgid "It only takes a minute."
+msgstr ""
+
+#: includes/class-memzu-templates.php:116
+msgid "Launch"
+msgstr ""
+
+#: includes/class-memzu-templates.php:119
+msgid "For SaaS, apps and software. Work-email trial signup with company and team size, proof numbers and a customer quote."
+msgstr ""
+
+#: includes/class-memzu-templates.php:133
+#: includes/class-memzu-templates.php:152
+msgid "Work email"
+msgstr ""
+
+#: includes/class-memzu-templates.php:137
+msgid "Log in to your workspace"
+msgstr ""
+
+#: includes/class-memzu-templates.php:138
+msgid "Good to see you again."
+msgstr ""
+
+#: includes/class-memzu-templates.php:142
+msgid "Your workspace"
+msgstr ""
+
+#: includes/class-memzu-templates.php:143
+msgid "Pick up right where your team left off."
+msgstr ""
+
+#: includes/class-memzu-templates.php:144
+msgid "Projects, reports and conversations stay in sync across every device."
+msgstr ""
+
+#: includes/class-memzu-templates.php:145
+msgid "99.99% | Uptime"
+msgstr ""
+
+#: includes/class-memzu-templates.php:145
+msgid "24/7 | Support"
+msgstr ""
+
+#: includes/class-memzu-templates.php:145
+msgid "150+ | Integrations"
+msgstr ""
+
+#: includes/class-memzu-templates.php:153
+msgid "Company"
+msgstr ""
+
+#: includes/class-memzu-templates.php:154
+msgid "Job title"
+msgstr ""
+
+#: includes/class-memzu-templates.php:159
+msgid "Start your free trial"
+msgstr ""
+
+#: includes/class-memzu-templates.php:160
+msgid "14 days free. No credit card required."
+msgstr ""
+
+#: includes/class-memzu-templates.php:161
+msgid "Start free trial"
+msgstr ""
+
+#: includes/class-memzu-templates.php:167
+msgid "Free for 14 days"
+msgstr ""
+
+#: includes/class-memzu-templates.php:168
+msgid "Ship faster with your whole team."
+msgstr ""
+
+#: includes/class-memzu-templates.php:169
+msgid "Unlimited projects during the trial"
+msgstr ""
+
+#: includes/class-memzu-templates.php:169
+msgid "Invite your teammates in seconds"
+msgstr ""
+
+#: includes/class-memzu-templates.php:169
+msgid "Import your data in one click"
+msgstr ""
+
+#: includes/class-memzu-templates.php:170
+msgid "We moved our entire team over in a single afternoon. It just works."
+msgstr ""
+
+#: includes/class-memzu-templates.php:171
+msgid "Daniel Okafor, CTO at Northwind"
+msgstr ""
+
+#: includes/class-memzu-templates.php:256
+msgid "Template not found."
+msgstr ""
+
+#. translators: %s: template name
+#: includes/class-memzu-templates.php:260
+#, php-format
+msgid "%s — Login"
+msgstr ""
+
+#. translators: %s: template name
+#: includes/class-memzu-templates.php:262
+#, php-format
+msgid "%s — Sign up"
+msgstr ""
+
+#: includes/class-memzu-upsell.php:141
+msgid "Academy"
+msgstr ""
+
+#: includes/class-memzu-upsell.php:141
+msgid "Online courses"
+msgstr ""
+
+#: includes/class-memzu-upsell.php:141
+msgid "Student sign-up with goals and level, a learning panel and a progress promise."
+msgstr ""
+
+#: includes/class-memzu-upsell.php:142
+msgid "Studio"
+msgstr ""
+
+#: includes/class-memzu-upsell.php:142
+msgid "Fitness & wellness"
+msgstr ""
+
+#: includes/class-memzu-upsell.php:142
+msgid "Energetic split layout for gyms, yoga studios and coaches."
+msgstr ""
+
+#: includes/class-memzu-upsell.php:143
+msgid "Care"
+msgstr ""
+
+#: includes/class-memzu-upsell.php:143
+msgid "Clinics & health"
+msgstr ""
+
+#: includes/class-memzu-upsell.php:143
+msgid "A calm, light patient portal with date of birth and contact details."
+msgstr ""
+
+#: includes/class-memzu-upsell.php:144
+msgid "Estate"
+msgstr ""
+
+#: includes/class-memzu-upsell.php:144
+#: resources/js/admin-templates.js:47
+msgid "Real estate"
+msgstr ""
+
+#: includes/class-memzu-upsell.php:144
+msgid "Buyers and sellers sign up for new listings, with a testimonial panel."
+msgstr ""
+
+#: includes/class-memzu-upsell.php:145
+msgid "Boutique"
+msgstr ""
+
+#: includes/class-memzu-upsell.php:145
+msgid "Online store"
+msgstr ""
+
+#: includes/class-memzu-upsell.php:145
+msgid "A fashion banner with style picks for shop members."
+msgstr ""
+
+#: includes/class-memzu-upsell.php:146
+msgid "Cause"
+msgstr ""
+
+#: includes/class-memzu-upsell.php:146
+#: resources/js/admin-templates.js:49
+msgid "Nonprofit & community"
+msgstr ""
+
+#: includes/class-memzu-upsell.php:146
+msgid "Warm volunteer and supporter sign-up with an impact panel."
+msgstr ""
+
+#: includes/class-memzu-upsell.php:147
+msgid "Editorial"
+msgstr ""
+
+#: includes/class-memzu-upsell.php:147
+#: resources/js/admin-templates.js:50
+msgid "News & media"
+msgstr ""
+
+#: includes/class-memzu-upsell.php:147
+msgid "A paper-like reader sign-up for newsletters and paid articles."
+msgstr ""
+
+#: includes/class-memzu-upsell.php:148
+msgid "Creator"
+msgstr ""
+
+#: includes/class-memzu-upsell.php:148
+msgid "Creators & coaches"
+msgstr ""
+
+#: includes/class-memzu-upsell.php:148
+msgid "Fan membership with a personal welcome and member perks."
+msgstr ""
+
+#: includes/class-memzu-upsell.php:149
+msgid "Summit"
+msgstr ""
+
+#: includes/class-memzu-upsell.php:149
+#: resources/js/admin-templates.js:52
+msgid "Events"
+msgstr ""
+
+#: includes/class-memzu-upsell.php:149
+msgid "Full-page dark event design with a ticket picker."
+msgstr ""
+
+#: includes/class-memzu-upsell.php:150
+msgid "Advisor"
+msgstr ""
+
+#: includes/class-memzu-upsell.php:150
+msgid "Finance & consulting"
+msgstr ""
+
+#: includes/class-memzu-upsell.php:150
+msgid "A secure client portal with a math check and no social login."
+msgstr ""
+
+#: includes/class-memzu-upsell.php:151
+msgid "Talent"
+msgstr ""
+
+#: includes/class-memzu-upsell.php:151
+#: resources/js/admin-templates.js:53
+msgid "Jobs & careers"
+msgstr ""
+
+#: includes/class-memzu-upsell.php:151
+msgid "Candidate sign-up with role, experience and a CV upload."
+msgstr ""
+
+#: includes/class-memzu-users.php:41
+#: resources/js/admin-pages.js:641
+#: resources/js/admin-pages.js:893
+msgid "Email not confirmed"
+msgstr ""
+
+#: includes/class-memzu-users.php:42
+#: resources/js/admin-core.js:682
+#: resources/js/admin-pages.js:327
+#: resources/js/admin-pages.js:643
+msgid "Rejected"
+msgstr ""
+
+#: includes/class-memzu-users.php:43
+#: resources/js/admin-core.js:683
+#: resources/js/admin-pages.js:326
+#: resources/js/admin-pages.js:642
+msgid "Suspended"
+msgstr ""
+
+#. translators: 1: old status, 2: new status
+#: includes/class-memzu-users.php:118
+#, php-format
+msgid "Status changed from %1$s to %2$s"
+msgstr ""
+
+#: includes/class-memzu-users.php:140
+msgid "Your account is waiting for approval. We will email you as soon as it is ready."
+msgstr ""
+
+#: includes/class-memzu-users.php:141
+msgid "Please confirm your email address first. Check your inbox for the link we sent."
+msgstr ""
+
+#: includes/class-memzu-users.php:142
+msgid "This account was not approved."
+msgstr ""
+
+#: includes/class-memzu-users.php:143
+msgid "This account is suspended. Please contact us."
+msgstr ""
+
+#: includes/gateways/class-memzu-gateway-paypal.php:62
+msgid "Add the Client ID and Secret, then save."
+msgstr ""
+
+#: includes/gateways/class-memzu-gateway-paypal.php:124
+msgid "Could not connect to PayPal. Check the API credentials."
+msgstr ""
+
+#: includes/gateways/class-memzu-gateway-paypal.php:160
+msgid "PayPal could not process the request."
+msgstr ""
+
+#: includes/gateways/class-memzu-gateway-paypal.php:224
+msgid "PayPal did not return a payment link."
+msgstr ""
+
+#: templates/account.php:31
+#: resources/js/admin-pages.js:688
+msgid "Overview"
+msgstr ""
+
+#: templates/account.php:32
+#: templates/account.php:133
+#: resources/js/admin-builder.js:21
+#: resources/js/admin-builder.js:768
+#: resources/js/admin-pages.js:432
+msgid "Profile"
+msgstr ""
+
+#: templates/account.php:35
+#: templates/account.php:305
+#: resources/js/admin-pages.js:248
+msgid "Security"
+msgstr ""
+
+#: templates/account.php:36
+#: templates/account.php:353
+msgid "Privacy"
+msgstr ""
+
+#. translators: %d: percent
+#: templates/account.php:48
+#, php-format
+msgid "Profile %d%% complete"
+msgstr ""
+
+#: templates/account.php:57
+#: resources/js/admin-builder.js:19
+#: resources/js/admin-pages-2.js:552
+msgid "Account"
+msgstr ""
+
+#. translators: %s: name
+#: templates/account.php:70
+#, php-format
+msgid "Hi, %s"
+msgstr ""
+
+#. translators: %s: name
+#: templates/account.php:71
+msgid "Here is everything about your membership in one place."
+msgstr ""
+
+#: templates/account.php:79
+msgid "Your new email address is confirmed."
+msgstr ""
+
+#: templates/account.php:81
+msgid "This email change link is not valid or has expired. Change your email again to get a new link."
+msgstr ""
+
+#. translators: %s: plan
+#: templates/account.php:87
+#, php-format
+msgid "Your %s membership is waiting for payment."
+msgstr ""
+
+#: templates/account.php:90
+msgid "Complete payment"
+msgstr ""
+
+#: templates/account.php:99
+msgid "Membership card"
+msgstr ""
+
+#: templates/account.php:106
+#: templates/account.php:109
+#: resources/js/admin-pages-2.js:115
+#: resources/js/admin-pages.js:427
+#: resources/js/admin-pages.js:598
+msgid "Member"
+msgstr ""
+
+#: templates/account.php:110
+msgid "Since"
+msgstr ""
+
+#: templates/account.php:111
+#: templates/account.php:232
+#: resources/js/admin-pages.js:808
+msgid "Renews"
+msgstr ""
+
+#: templates/account.php:111
+msgid "Valid thru"
+msgstr ""
+
+#: templates/account.php:111
+msgid "Valid"
+msgstr ""
+
+#: templates/account.php:120
+msgid "None yet"
+msgstr ""
+
+#: templates/account.php:124
+msgid "Browse plans"
+msgstr ""
+
+#: templates/account.php:128
+msgid "Days left"
+msgstr ""
+
+#: templates/account.php:130
+msgid "Renews automatically"
+msgstr ""
+
+#: templates/account.php:130
+msgid "Renew before it ends"
+msgstr ""
+
+#: templates/account.php:130
+#: resources/js/admin-pages.js:808
+msgid "No end date"
+msgstr ""
+
+#: templates/account.php:136
+msgid "Complete profile"
+msgstr ""
+
+#: templates/account.php:138
+msgid "Looking great"
+msgstr ""
+
+#: templates/account.php:153
+msgid "Security settings"
+msgstr ""
+
+#: templates/account.php:160
+msgid "Your profile"
+msgstr ""
+
+#: templates/account.php:161
+msgid "This is what other members see on your profile."
+msgstr ""
+
+#: templates/account.php:181
+#: resources/js/admin-pages-2.js:783
+msgid "Save changes"
+msgstr ""
+
+#: templates/account.php:199
+msgid "Your plans, renewals and upgrades."
+msgstr ""
+
+#: templates/account.php:204
+msgid "No membership yet"
+msgstr ""
+
+#: templates/account.php:205
+msgid "Pick a plan to unlock members-only content."
+msgstr ""
+
+#: templates/account.php:206
+#: templates/locked.php:90
+#: resources/js/upsell.js:107
+msgid "See plans"
+msgstr ""
+
+#. translators: %d: days
+#: templates/account.php:226
+#, php-format
+msgid "%d days left"
+msgstr ""
+
+#: templates/account.php:232
+#: resources/js/admin-pages.js:394
+#: resources/js/admin-pages.js:709
+msgid "Never"
+msgstr ""
+
+#: templates/account.php:234
+msgid "Paid with"
+msgstr ""
+
+#: templates/account.php:239
+msgid "Renew"
+msgstr ""
+
+#. translators: %s: date
+#: templates/account.php:242
+#, php-format
+msgid "Cancel this membership? You keep access until %s."
+msgstr ""
+
+#. translators: %s: date
+#: templates/account.php:242
+msgid "Cancel this membership? Access ends right away."
+msgstr ""
+
+#. translators: %s: date
+#: templates/account.php:242
+#: resources/js/admin-builder.js:1276
+#: resources/js/admin-core.js:429
+#: resources/js/admin-pages-2.js:170
+#: resources/js/admin-pages-2.js:691
+#: resources/js/admin-pages.js:483
+#: resources/js/admin-pages.js:538
+#: resources/js/admin-pages.js:781
+#: resources/js/admin-pages.js:786
+#: resources/js/admin-pages.js:1341
+#: resources/js/admin-templates.js:123
+#: resources/js/admin-templates.js:264
+msgid "Cancel"
+msgstr ""
+
+#: templates/account.php:259
+msgid "Change plan"
+msgstr ""
+
+#: templates/account.php:259
+msgid "Available plans"
+msgstr ""
+
+#: templates/account.php:276
+msgid "Receipts and invoices for everything you paid."
+msgstr ""
+
+#: templates/account.php:279
+#: resources/js/admin-pages-2.js:96
+#: resources/js/admin-pages.js:736
+msgid "No payments yet"
+msgstr ""
+
+#: templates/account.php:283
+msgid "Actions"
+msgstr ""
+
+#. translators: %s: date
+#: templates/account.php:306
+#, php-format
+msgid "Last login: %s"
+msgstr ""
+
+#. translators: %s: date
+#: templates/account.php:306
+msgid "Keep your account safe."
+msgstr ""
+
+#: templates/account.php:312
+msgid "Current password"
+msgstr ""
+
+#: templates/account.php:317
+#: templates/reset-password.php:34
+msgid "New password"
+msgstr ""
+
+#: templates/account.php:323
+msgid "Repeat new password"
+msgstr ""
+
+#: templates/account.php:329
+msgid "Update password"
+msgstr ""
+
+#: templates/account.php:343
+msgid "Log out everywhere else"
+msgstr ""
+
+#: templates/account.php:344
+msgid "Signs you out on every other phone, tablet or computer."
+msgstr ""
+
+#: templates/account.php:346
+msgid "Log out other devices"
+msgstr ""
+
+#: templates/account.php:354
+msgid "Your data belongs to you."
+msgstr ""
+
+#: templates/account.php:358
+msgid "Download my data"
+msgstr ""
+
+#: templates/account.php:359
+msgid "Get a copy of your profile, memberships and payments."
+msgstr ""
+
+#: templates/account.php:361
+msgid "Request export"
+msgstr ""
+
+#: templates/account.php:366
+msgid "Delete my account"
+msgstr ""
+
+#: templates/account.php:367
+msgid "This removes your account and cancels your memberships immediately. It cannot be undone."
+msgstr ""
+
+#: templates/account.php:367
+msgid "We will confirm by email and then remove your account."
+msgstr ""
+
+#: templates/account.php:370
+msgid "Type your password to confirm"
+msgstr ""
+
+#: templates/account.php:376
+msgid "Are you sure you want to delete your account?"
+msgstr ""
+
+#: templates/account.php:376
+#: resources/js/admin-pages.js:997
+msgid "Delete account"
+msgstr ""
+
+#. translators: %s: plan
+#: templates/checkout-done.php:29
+#, php-format
+msgid "Welcome to %s!"
+msgstr ""
+
+#. translators: %s: amount
+#: templates/checkout-done.php:30
+#, php-format
+msgid "Your payment of %s went through and your membership is active."
+msgstr ""
+
+#. translators: %s: amount
+#: templates/checkout-done.php:30
+msgid "Your membership is active. Enjoy!"
+msgstr ""
+
+#: templates/checkout-done.php:33
+msgid "We are confirming your payment"
+msgstr ""
+
+#: templates/checkout-done.php:34
+msgid "This usually takes a few seconds. Refresh this page, or check your account in a minute."
+msgstr ""
+
+#: templates/checkout-done.php:37
+#: templates/logged-in.php:20
+msgid "Go to my account"
+msgstr ""
+
+#: templates/checkout.php:24
+msgid "Pay with your PayPal balance or card"
+msgstr ""
+
+#: templates/checkout.php:30
+msgid "Payment cancelled — nothing was charged. You can try again whenever you are ready."
+msgstr ""
+
+#: templates/checkout.php:37
+msgid "Renewing"
+msgstr ""
+
+#: templates/checkout.php:37
+msgid "You are joining"
+msgstr ""
+
+#: templates/checkout.php:61
+#: resources/js/admin-pages-2.js:155
+msgid "Subtotal"
+msgstr ""
+
+#: templates/checkout.php:71
+msgid "Due today"
+msgstr ""
+
+#: templates/checkout.php:84
+msgid "I have an account"
+msgstr ""
+
+#. translators: 1: current plan, 2: new plan
+#: templates/checkout.php:97
+#, php-format
+msgid "You are switching from %1$s to %2$s. Your current plan ends when the new one starts."
+msgstr ""
+
+#: templates/checkout.php:112
+#: templates/invoice.php:58
+msgid "Payment method"
+msgstr ""
+
+#: templates/checkout.php:114
+msgid "Payments are not set up yet. Please contact the site owner."
+msgstr ""
+
+#. translators: %s: amount
+#: templates/checkout.php:144
+#, php-format
+msgid "Pay %s"
+msgstr ""
+
+#: templates/checkout.php:151
+msgid "Secure checkout. Cancel any time from your account."
+msgstr ""
+
+#. translators: %s: invoice number
+#: templates/invoice.php:27
+#, php-format
+msgid "Invoice %s"
+msgstr ""
+
+#: templates/invoice.php:31
+msgid "Print or save as PDF"
+msgstr ""
+
+#: templates/invoice.php:50
+msgid "Billed to"
+msgstr ""
+
+#: templates/invoice.php:63
+#: resources/js/admin-pages.js:1275
+msgid "Description"
+msgstr ""
+
+#: templates/invoice.php:65
+#: resources/js/admin-pages-2.js:105
+msgid "renewal"
+msgstr ""
+
+#: templates/invoice.php:70
+msgid "Total"
+msgstr ""
+
+#. translators: %s: transaction id
+#: templates/invoice.php:73
+#, php-format
+msgid "Transaction: %s"
+msgstr ""
+
+#: templates/invoice.php:75
+msgid "Thank you for being a member."
+msgstr ""
+
+#: templates/locked.php:41
+msgid "This is for members"
+msgstr ""
+
+#: templates/locked.php:41
+msgid "Log in or create a free account to keep reading."
+msgstr ""
+
+#: templates/locked.php:42
+msgid "Unlock this with a membership"
+msgstr ""
+
+#: templates/locked.php:42
+msgid "Choose a plan below and get instant access."
+msgstr ""
+
+#: templates/locked.php:43
+msgid "You do not have access to this"
+msgstr ""
+
+#: templates/locked.php:43
+msgid "Your account type cannot open this content."
+msgstr ""
+
+#. translators: %s: date
+#: templates/locked.php:66
+#, php-format
+msgid "Unlocks on %s"
+msgstr ""
+
+#: templates/logged-in.php:17
+msgid "You are logged in"
+msgstr ""
+
+#: templates/lost-password.php:17
+msgid "Forgot your password?"
+msgstr ""
+
+#: templates/lost-password.php:18
+msgid "Enter your username or email and we will send you a link to choose a new one."
+msgstr ""
+
+#: templates/lost-password.php:29
+msgid "Send reset link"
+msgstr ""
+
+#: templates/lost-password.php:31
+msgid "Back to log in"
+msgstr ""
+
+#: templates/plans.php:26
+msgid "No plans are available right now."
+msgstr ""
+
+#: templates/plans.php:37
+#: resources/js/admin-pages.js:1204
+msgid "Most popular"
+msgstr ""
+
+#: templates/plans.php:58
+msgid "Your current plan"
+msgstr ""
+
+#: templates/reset-password.php:18
+msgid "This link has expired"
+msgstr ""
+
+#: templates/reset-password.php:19
+msgid "Reset links work once and only for a short time. Ask for a fresh one below."
+msgstr ""
+
+#: templates/reset-password.php:21
+msgid "Send a new link"
+msgstr ""
+
+#: templates/reset-password.php:28
+msgid "Choose a new password"
+msgstr ""
+
+#. translators: %s: username
+#: templates/reset-password.php:29
+#, php-format
+msgid "For the account %s"
+msgstr ""
+
+#: templates/reset-password.php:40
+msgid "Repeat it"
+msgstr ""
+
+#: templates/reset-password.php:46
+msgid "Save new password"
+msgstr ""
+
+#: resources/js/admin-app.js:22
+msgid "All members"
+msgstr ""
+
+#: resources/js/admin-app.js:23
+#: resources/js/admin-pages.js:190
+#: resources/js/admin-pages.js:887
+msgid "Action Center"
+msgstr ""
+
+#: resources/js/admin-app.js:26
+#: resources/js/admin-app.js:373
+#: resources/js/admin-pages-2.js:422
+#: resources/js/admin-pages-2.js:505
+#: resources/js/admin-pages.js:1068
+msgid "Plans"
+msgstr ""
+
+#: resources/js/admin-app.js:30
+#: resources/js/admin-pages-2.js:230
+#: resources/js/upsell.js:51
+msgid "Forms"
+msgstr ""
+
+#: resources/js/admin-app.js:31
+#: resources/js/admin-app.js:285
+#: resources/js/admin-pages-2.js:911
+#: resources/js/admin-sitepages.js:28
+msgid "Pages"
+msgstr ""
+
+#: resources/js/admin-app.js:32
+#: resources/js/admin-pages-2.js:345
+msgid "Content access"
+msgstr ""
+
+#: resources/js/admin-app.js:36
+#: resources/js/admin-pages-2.js:545
+msgid "Emails"
+msgstr ""
+
+#: resources/js/admin-app.js:75
+msgid "Section"
+msgstr ""
+
+#: resources/js/admin-app.js:116
+msgid "Search and commands"
+msgstr ""
+
+#: resources/js/admin-app.js:118
+msgid "Search…"
+msgstr ""
+
+#: resources/js/admin-app.js:126
+msgid "View site"
+msgstr ""
+
+#: resources/js/admin-app.js:256
+#: resources/js/admin-app.js:273
+msgid "Go to"
+msgstr ""
+
+#: resources/js/admin-app.js:261
+#: resources/js/admin-app.js:264
+#: resources/js/admin-app.js:267
+#: resources/js/admin-app.js:270
+msgid "Create"
+msgstr ""
+
+#: resources/js/admin-app.js:261
+#: resources/js/admin-pages.js:510
+msgid "Add a member"
+msgstr ""
+
+#: resources/js/admin-app.js:264
+#: resources/js/admin-pages.js:1070
+#: resources/js/admin-pages.js:1347
+msgid "New plan"
+msgstr ""
+
+#: resources/js/admin-app.js:267
+#: resources/js/admin-pages-2.js:230
+msgid "New form"
+msgstr ""
+
+#: resources/js/admin-app.js:270
+msgid "New access rule"
+msgstr ""
+
+#: resources/js/admin-app.js:273
+msgid "Activity log"
+msgstr ""
+
+#: resources/js/admin-app.js:276
+msgid "Payment gateways"
+msgstr ""
+
+#: resources/js/admin-app.js:279
+msgid "Registration & spam protection"
+msgstr ""
+
+#: resources/js/admin-app.js:282
+#: resources/js/admin-pages-2.js:755
+#: resources/js/upsell.js:41
+msgid "Login & security"
+msgstr ""
+
+#: resources/js/admin-app.js:288
+msgid "Links"
+msgstr ""
+
+#: resources/js/admin-app.js:288
+msgid "Open the pricing page"
+msgstr ""
+
+#: resources/js/admin-app.js:302
+msgid "Search members, plans, invoices or type a command…"
+msgstr ""
+
+#: resources/js/admin-app.js:302
+msgid "Search"
+msgstr ""
+
+#: resources/js/admin-app.js:307
+msgid "to move"
+msgstr ""
+
+#: resources/js/admin-app.js:307
+msgid "to open"
+msgstr ""
+
+#: resources/js/admin-app.js:345
+msgid "Nothing found."
+msgstr ""
+
+#: resources/js/admin-builder.js:20
+#: resources/js/admin-builder.js:1371
+#: resources/js/admin-builder.js:1375
+#: resources/js/admin-pages-2.js:275
+#: resources/js/admin-templates.js:60
+msgid "Login"
+msgstr ""
+
+#: resources/js/admin-builder.js:22
+msgid "Choices"
+msgstr ""
+
+#: resources/js/admin-builder.js:23
+#: resources/js/admin-pages-2.js:760
+msgid "Advanced"
+msgstr ""
+
+#: resources/js/admin-builder.js:24
+#: resources/js/admin-builder.js:915
+#: resources/js/admin-builder.js:1078
+#: resources/js/admin-builder.js:1079
+msgid "Layout"
+msgstr ""
+
+#: resources/js/admin-builder.js:144
+msgid "Form name"
+msgstr ""
+
+#: resources/js/admin-builder.js:146
+msgid "Undo (⌘Z)"
+msgstr ""
+
+#: resources/js/admin-builder.js:147
+msgid "Redo (⇧⌘Z)"
+msgstr ""
+
+#: resources/js/admin-builder.js:149
+#: resources/js/admin-builder.js:1286
+#: resources/js/admin-pages-2.js:691
+#: resources/js/admin-sitepages.js:119
+#: resources/js/admin-sitepages.js:148
+msgid "Save"
+msgstr ""
+
+#: resources/js/admin-builder.js:151
+#: resources/js/admin-templates.js:489
+msgid "Desktop"
+msgstr ""
+
+#: resources/js/admin-builder.js:152
+msgid "Tablet"
+msgstr ""
+
+#: resources/js/admin-builder.js:159
+msgid "Back to forms"
+msgstr ""
+
+#: resources/js/admin-builder.js:164
+#: resources/js/admin-pages-2.js:277
+msgid "Draft"
+msgstr ""
+
+#: resources/js/admin-builder.js:174
+#: resources/js/admin-templates.js:208
+#: resources/js/upsell.js:56
+msgid "Templates"
+msgstr ""
+
+#: resources/js/admin-builder.js:177
+msgid "Find a field…"
+msgstr ""
+
+#: resources/js/admin-builder.js:225
+msgid "Already in the form"
+msgstr ""
+
+#. translators: %s: field type name
+#: resources/js/admin-builder.js:225
+#, js-format
+msgid "Click or drag to add “%s”"
+msgstr ""
+
+#: resources/js/admin-builder.js:238
+msgid "Login forms always use username or email and password."
+msgstr ""
+
+#: resources/js/admin-builder.js:238
+msgid "Tip: drag fields in the form to change their order."
+msgstr ""
+
+#: resources/js/admin-builder.js:293
+msgid "Drag to move"
+msgstr ""
+
+#: resources/js/admin-builder.js:297
+msgid "Move up"
+msgstr ""
+
+#: resources/js/admin-builder.js:301
+msgid "Move down"
+msgstr ""
+
+#: resources/js/admin-builder.js:305
+msgid "Duplicate (⌘D)"
+msgstr ""
+
+#: resources/js/admin-builder.js:309
+#: resources/js/admin-pages-2.js:304
+#: resources/js/admin-pages-2.js:305
+#: resources/js/admin-pages.js:491
+#: resources/js/admin-pages.js:492
+#: resources/js/admin-pages.js:760
+#: resources/js/admin-pages.js:998
+#: resources/js/admin-pages.js:1328
+#: resources/js/admin-pages.js:1329
+msgid "Delete"
+msgstr ""
+
+#: resources/js/admin-builder.js:420
+msgid "(copy)"
+msgstr ""
+
+#: resources/js/admin-builder.js:590
+msgid "Field"
+msgstr ""
+
+#: resources/js/admin-builder.js:592
+#: resources/js/admin-sitepages.js:206
+#: resources/js/blocks.js:25
+msgid "Form"
+msgstr ""
+
+#: resources/js/admin-builder.js:592
+msgid "Style"
+msgstr ""
+
+#: resources/js/admin-builder.js:696
+msgid "Saved to the member’s account"
+msgstr ""
+
+#: resources/js/admin-builder.js:696
+msgid "Layout element"
+msgstr ""
+
+#: resources/js/admin-builder.js:696
+msgid "Custom profile field"
+msgstr ""
+
+#: resources/js/admin-builder.js:702
+msgid "Label"
+msgstr ""
+
+#: resources/js/admin-builder.js:705
+msgid "Placeholder"
+msgstr ""
+
+#: resources/js/admin-builder.js:708
+msgid "Help text"
+msgstr ""
+
+#: resources/js/admin-builder.js:716
+msgid "This field is always required."
+msgstr ""
+
+#: resources/js/admin-builder.js:723
+msgid "Width"
+msgstr ""
+
+#: resources/js/admin-builder.js:723
+msgid "Full"
+msgstr ""
+
+#: resources/js/admin-builder.js:730
+msgid "Show icon"
+msgstr ""
+
+#: resources/js/admin-builder.js:732
+msgid "Basics"
+msgstr ""
+
+#: resources/js/admin-builder.js:742
+msgid "Max characters"
+msgstr ""
+
+#: resources/js/admin-builder.js:742
+msgid "0 = no limit"
+msgstr ""
+
+#: resources/js/admin-builder.js:745
+msgid "Default value"
+msgstr ""
+
+#: resources/js/admin-builder.js:748
+msgid "Max size (KB)"
+msgstr ""
+
+#: resources/js/admin-builder.js:751
+msgid "Offer these plans"
+msgstr ""
+
+#: resources/js/admin-builder.js:757
+msgid "None selected = all public plans. Paid plans send the new member to checkout."
+msgstr ""
+
+#: resources/js/admin-builder.js:760
+msgid "Field key"
+msgstr ""
+
+#: resources/js/admin-builder.js:760
+msgid "Made from the label"
+msgstr ""
+
+#: resources/js/admin-builder.js:760
+msgid "Stored as user meta memzu_{key}. Change only before members sign up."
+msgstr ""
+
+#: resources/js/admin-builder.js:769
+msgid "Members can edit it later"
+msgstr ""
+
+#: resources/js/admin-builder.js:769
+msgid "From their account page."
+msgstr ""
+
+#: resources/js/admin-builder.js:779
+#: resources/js/admin-pages-2.js:298
+msgid "Duplicate"
+msgstr ""
+
+#: resources/js/admin-builder.js:782
+msgid "Delete field"
+msgstr ""
+
+#: resources/js/admin-builder.js:792
+msgid "Title"
+msgstr ""
+
+#: resources/js/admin-builder.js:793
+msgid "Subtitle"
+msgstr ""
+
+#: resources/js/admin-builder.js:794
+msgid "Button text"
+msgstr ""
+
+#: resources/js/admin-builder.js:796
+#: resources/js/admin-builder.js:1104
+msgid "Text"
+msgstr ""
+
+#: resources/js/admin-builder.js:800
+msgid "Success message"
+msgstr ""
+
+#: resources/js/admin-builder.js:801
+#: resources/js/admin-pages.js:168
+msgid "Approval"
+msgstr ""
+
+#: resources/js/admin-builder.js:802
+#: resources/js/admin-builder.js:811
+msgid "Use the site setting"
+msgstr ""
+
+#: resources/js/admin-builder.js:803
+msgid "Approve right away"
+msgstr ""
+
+#: resources/js/admin-builder.js:804
+msgid "Confirm email first"
+msgstr ""
+
+#: resources/js/admin-builder.js:805
+msgid "Admin approves"
+msgstr ""
+
+#: resources/js/admin-builder.js:806
+msgid "Email, then admin"
+msgstr ""
+
+#: resources/js/admin-builder.js:811
+msgid "Role for new members"
+msgstr ""
+
+#: resources/js/admin-builder.js:817
+msgid "Log in after signup"
+msgstr ""
+
+#: resources/js/admin-builder.js:817
+msgid "Default"
+msgstr ""
+
+#: resources/js/admin-builder.js:817
+#: resources/js/admin-pages.js:711
+msgid "Yes"
+msgstr ""
+
+#: resources/js/admin-builder.js:817
+msgid "No"
+msgstr ""
+
+#: resources/js/admin-builder.js:822
+msgid "Then go to"
+msgstr ""
+
+#: resources/js/admin-builder.js:822
+#: resources/js/admin-pages-2.js:959
+msgid "After login, go to"
+msgstr ""
+
+#: resources/js/admin-builder.js:823
+msgid "After signing up"
+msgstr ""
+
+#: resources/js/admin-builder.js:823
+msgid "After logging in"
+msgstr ""
+
+#: resources/js/admin-builder.js:827
+msgid "Show “Already a member? Log in”"
+msgstr ""
+
+#: resources/js/admin-builder.js:828
+msgid "Show password checklist"
+msgstr ""
+
+#: resources/js/admin-builder.js:830
+msgid "Show “Create an account” link"
+msgstr ""
+
+#: resources/js/admin-builder.js:831
+msgid "Show “Forgot password?”"
+msgstr ""
+
+#: resources/js/admin-builder.js:832
+msgid "Show “Keep me logged in”"
+msgstr ""
+
+#: resources/js/admin-builder.js:834
+msgid "Links & extras"
+msgstr ""
+
+#: resources/js/admin-builder.js:836
+msgid "Use this form"
+msgstr ""
+
+#: resources/js/admin-builder.js:837
+msgid "Copy"
+msgstr ""
+
+#: resources/js/admin-builder.js:840
+msgid "Paste into any page, or use the Memzu block."
+msgstr ""
+
+#: resources/js/admin-builder.js:841
+msgid "Use on the registration page"
+msgstr ""
+
+#: resources/js/admin-builder.js:841
+msgid "Use on the login page"
+msgstr ""
+
+#: resources/js/admin-builder.js:844
+msgid "Becomes the default form for the plugin pages and blocks."
+msgstr ""
+
+#: resources/js/admin-builder.js:847
+msgid "Put it on a page"
+msgstr ""
+
+#: resources/js/admin-builder.js:856
+msgid "Clean"
+msgstr ""
+
+#: resources/js/admin-builder.js:857
+#: resources/js/admin-builder.js:953
+#: resources/js/admin-templates.js:37
+msgid "Soft"
+msgstr ""
+
+#: resources/js/admin-builder.js:858
+#: resources/js/admin-templates.js:31
+msgid "Glass"
+msgstr ""
+
+#: resources/js/admin-builder.js:859
+#: resources/js/admin-templates.js:33
+msgid "Bold"
+msgstr ""
+
+#: resources/js/admin-builder.js:860
+#: resources/js/admin-templates.js:32
+msgid "Minimal"
+msgstr ""
+
+#: resources/js/admin-builder.js:861
+msgid "Midnight"
+msgstr ""
+
+#: resources/js/admin-builder.js:883
+msgid "Theme"
+msgstr ""
+
+#: resources/js/admin-builder.js:891
+msgid "Colors & shape"
+msgstr ""
+
+#: resources/js/admin-builder.js:892
+msgid "Accent color"
+msgstr ""
+
+#: resources/js/admin-builder.js:893
+msgid "Use brand color"
+msgstr ""
+
+#: resources/js/admin-builder.js:899
+msgid "Corner radius"
+msgstr ""
+
+#: resources/js/admin-builder.js:904
+msgid "Field spacing"
+msgstr ""
+
+#: resources/js/admin-builder.js:909
+msgid "Form width"
+msgstr ""
+
+#: resources/js/admin-builder.js:916
+msgid "Labels"
+msgstr ""
+
+#: resources/js/admin-builder.js:916
+msgid "Above"
+msgstr ""
+
+#: resources/js/admin-builder.js:916
+msgid "Floating"
+msgstr ""
+
+#: resources/js/admin-builder.js:916
+#: resources/js/admin-pages.js:1112
+msgid "Hidden"
+msgstr ""
+
+#: resources/js/admin-builder.js:921
+msgid "Field size"
+msgstr ""
+
+#: resources/js/admin-builder.js:926
+#: resources/js/form-render.js:406
+msgid "Button"
+msgstr ""
+
+#: resources/js/admin-builder.js:926
+msgid "Full width"
+msgstr ""
+
+#: resources/js/admin-builder.js:926
+msgid "Auto"
+msgstr ""
+
+#: resources/js/admin-builder.js:931
+msgid "Alignment"
+msgstr ""
+
+#: resources/js/admin-builder.js:931
+#: resources/js/admin-builder.js:1001
+msgid "Center"
+msgstr ""
+
+#: resources/js/admin-builder.js:931
+#: resources/js/admin-builder.js:1001
+msgid "Left"
+msgstr ""
+
+#: resources/js/admin-builder.js:937
+msgid "Show as a card"
+msgstr ""
+
+#: resources/js/admin-builder.js:937
+msgid "Off blends the form into your page."
+msgstr ""
+
+#: resources/js/admin-builder.js:938
+msgid "Motion effects"
+msgstr ""
+
+#: resources/js/admin-builder.js:938
+msgid "Entrance, shake on errors and the success burst."
+msgstr ""
+
+#: resources/js/admin-builder.js:946
+#: resources/js/admin-templates.js:39
+msgid "Card"
+msgstr ""
+
+#: resources/js/admin-builder.js:947
+#: resources/js/admin-templates.js:29
+msgid "Split"
+msgstr ""
+
+#: resources/js/admin-builder.js:948
+msgid "Split right"
+msgstr ""
+
+#: resources/js/admin-builder.js:949
+#: resources/js/admin-builder.js:1114
+#: resources/js/admin-templates.js:34
+#: resources/js/form-render.js:308
+msgid "Banner"
+msgstr ""
+
+#: resources/js/admin-builder.js:952
+#: resources/js/admin-builder.js:1119
+msgid "None"
+msgstr ""
+
+#: resources/js/admin-builder.js:954
+msgid "Aurora"
+msgstr ""
+
+#: resources/js/admin-builder.js:955
+msgid "Mesh"
+msgstr ""
+
+#: resources/js/admin-builder.js:956
+msgid "Grid"
+msgstr ""
+
+#: resources/js/admin-builder.js:957
+msgid "Night"
+msgstr ""
+
+#: resources/js/admin-builder.js:958
+msgid "Sunset"
+msgstr ""
+
+#: resources/js/admin-builder.js:959
+#: resources/js/admin-pages.js:1299
+msgid "Color"
+msgstr ""
+
+#: resources/js/admin-builder.js:960
+#: resources/js/admin-builder.js:1095
+msgid "Gradient"
+msgstr ""
+
+#: resources/js/admin-builder.js:961
+#: resources/js/admin-builder.js:1030
+msgid "Photo"
+msgstr ""
+
+#: resources/js/admin-builder.js:968
+msgid "Inside my theme"
+msgstr ""
+
+#: resources/js/admin-builder.js:968
+msgid "Only the form. It sits in your page content, so the page keeps your theme’s look."
+msgstr ""
+
+#: resources/js/admin-builder.js:969
+msgid "Full page · Edge to edge"
+msgstr ""
+
+#: resources/js/admin-builder.js:969
+msgid "The design itself stretches across the whole page, just like the preview. No background needed."
+msgstr ""
+
+#: resources/js/admin-builder.js:970
+msgid "Full page · On a background"
+msgstr ""
+
+#: resources/js/admin-builder.js:970
+msgid "The form floats in the middle of a background you choose. Great for small forms."
+msgstr ""
+
+#: resources/js/admin-builder.js:974
+msgid "Best fit"
+msgstr ""
+
+#: resources/js/admin-builder.js:998
+msgid "Tip: with the Card layout the page is plain. Pick a Split or Banner layout below for a richer full page."
+msgstr ""
+
+#: resources/js/admin-builder.js:1001
+msgid "Form position"
+msgstr ""
+
+#: resources/js/admin-builder.js:1001
+msgid "Right"
+msgstr ""
+
+#: resources/js/admin-builder.js:1008
+msgid "Your theme’s header and footer always stay."
+msgstr ""
+
+#: resources/js/admin-builder.js:1010
+#: resources/js/admin-builder.js:1219
+#: resources/js/admin-sitepages.js:204
+#: resources/js/form-render.js:230
+msgid "Page"
+msgstr ""
+
+#: resources/js/admin-builder.js:1016
+msgid "From"
+msgstr ""
+
+#: resources/js/admin-builder.js:1016
+msgid "Page color"
+msgstr ""
+
+#: resources/js/admin-builder.js:1023
+msgid "To"
+msgstr ""
+
+#: resources/js/admin-builder.js:1031
+msgid "Darken the photo (%)"
+msgstr ""
+
+#: resources/js/admin-builder.js:1031
+msgid "0 = no shade, 85 = very dark. Keeps text readable."
+msgstr ""
+
+#: resources/js/admin-builder.js:1046
+msgid "Welcome back to the community."
+msgstr ""
+
+#: resources/js/admin-builder.js:1046
+msgid "Join thousands of happy members."
+msgstr ""
+
+#: resources/js/admin-builder.js:1047
+msgid "Everything you need, in one place."
+msgstr ""
+
+#: resources/js/admin-builder.js:1049
+msgid "Members-only content"
+msgstr ""
+
+#: resources/js/admin-builder.js:1049
+msgid "Cancel any time"
+msgstr ""
+
+#: resources/js/admin-builder.js:1049
+msgid "Private and secure"
+msgstr ""
+
+#: resources/js/admin-builder.js:1078
+msgid "Layout & background"
+msgstr ""
+
+#: resources/js/admin-builder.js:1081
+msgid "No background needed: the design fills the page edge to edge. Want a background? Choose “On a background” under Page."
+msgstr ""
+
+#: resources/js/admin-builder.js:1082
+msgid "Page background"
+msgstr ""
+
+#: resources/js/admin-builder.js:1082
+msgid "Background"
+msgstr ""
+
+#: resources/js/admin-builder.js:1082
+msgid "Covers the whole page."
+msgstr ""
+
+#: resources/js/admin-builder.js:1082
+msgid "A decorative backdrop behind the form."
+msgstr ""
+
+#: resources/js/admin-builder.js:1090
+msgid "Panel color"
+msgstr ""
+
+#: resources/js/admin-builder.js:1095
+msgid "Panel style"
+msgstr ""
+
+#: resources/js/admin-builder.js:1095
+msgid "Solid"
+msgstr ""
+
+#: resources/js/admin-builder.js:1095
+msgid "Pattern"
+msgstr ""
+
+#: resources/js/admin-builder.js:1095
+#: resources/js/admin-templates.js:36
+msgid "Light"
+msgstr ""
+
+#: resources/js/admin-builder.js:1100
+msgid "Icon"
+msgstr ""
+
+#: resources/js/admin-builder.js:1101
+msgid "Show your site name"
+msgstr ""
+
+#: resources/js/admin-builder.js:1102
+msgid "Small label"
+msgstr ""
+
+#: resources/js/admin-builder.js:1102
+msgid "e.g. Members area"
+msgstr ""
+
+#: resources/js/admin-builder.js:1103
+msgid "Headline"
+msgstr ""
+
+#: resources/js/admin-builder.js:1107
+msgid "Benefits (one per line)"
+msgstr ""
+
+#: resources/js/admin-builder.js:1108
+msgid "Image"
+msgstr ""
+
+#: resources/js/admin-builder.js:1109
+msgid "Testimonial"
+msgstr ""
+
+#: resources/js/admin-builder.js:1110
+msgid "Testimonial author"
+msgstr ""
+
+#: resources/js/admin-builder.js:1111
+msgid "Numbers (one per line)"
+msgstr ""
+
+#: resources/js/admin-builder.js:1111
+msgid "Number | label, e.g. 12k+ | Members"
+msgstr ""
+
+#: resources/js/admin-builder.js:1112
+msgid "Social proof line"
+msgstr ""
+
+#: resources/js/admin-builder.js:1112
+msgid "Join 12,000+ members"
+msgstr ""
+
+#: resources/js/admin-builder.js:1114
+#: resources/js/form-render.js:300
+msgid "Brand panel"
+msgstr ""
+
+#: resources/js/admin-builder.js:1143
+msgid "Choose image"
+msgstr ""
+
+#: resources/js/admin-builder.js:1178
+msgid "Design applied. Save to publish it."
+msgstr ""
+
+#: resources/js/admin-builder.js:1178
+msgid "Template applied. Save to publish it."
+msgstr ""
+
+#: resources/js/admin-builder.js:1191
+msgid "New page title"
+msgstr ""
+
+#: resources/js/admin-builder.js:1196
+msgid "Add to page"
+msgstr ""
+
+#: resources/js/admin-builder.js:1206
+msgid "Done! "
+msgstr ""
+
+#: resources/js/admin-builder.js:1207
+msgid "View the page"
+msgstr ""
+
+#: resources/js/admin-builder.js:1208
+msgid "The form is on the page"
+msgstr ""
+
+#: resources/js/admin-builder.js:1221
+msgid "+ Create a new page…"
+msgstr ""
+
+#: resources/js/admin-builder.js:1224
+msgid "The form is added to the end of the page, or swapped with the Memzu form already there."
+msgstr ""
+
+#: resources/js/admin-builder.js:1226
+msgid "Make it the site’s login page"
+msgstr ""
+
+#: resources/js/admin-builder.js:1226
+msgid "Make it the site’s registration page"
+msgstr ""
+
+#: resources/js/admin-builder.js:1228
+msgid "All login links will point to this page."
+msgstr ""
+
+#: resources/js/admin-builder.js:1228
+msgid "All “Create account” links will point to this page."
+msgstr ""
+
+#: resources/js/admin-builder.js:1244
+msgid "Not saved yet"
+msgstr ""
+
+#: resources/js/admin-builder.js:1246
+msgid "Unsaved changes"
+msgstr ""
+
+#: resources/js/admin-builder.js:1248
+msgid "Draft — save to publish"
+msgstr ""
+
+#: resources/js/admin-builder.js:1248
+msgid "All changes saved"
+msgstr ""
+
+#: resources/js/admin-builder.js:1272
+msgid "Save this form?"
+msgstr ""
+
+#: resources/js/admin-builder.js:1272
+msgid "Save your changes?"
+msgstr ""
+
+#: resources/js/admin-builder.js:1273
+msgid "You have not saved this form yet. Keep it as a draft to finish later, or discard it."
+msgstr ""
+
+#: resources/js/admin-builder.js:1273
+msgid "You have changes that are not saved yet."
+msgstr ""
+
+#: resources/js/admin-builder.js:1277
+#: resources/js/admin-pages-2.js:798
+#: resources/js/admin-templates.js:265
+msgid "Discard"
+msgstr ""
+
+#: resources/js/admin-builder.js:1277
+msgid "Don’t save"
+msgstr ""
+
+#: resources/js/admin-builder.js:1286
+msgid "Save as draft"
+msgstr ""
+
+#: resources/js/admin-builder.js:1316
+msgid "Saved as a draft"
+msgstr ""
+
+#: resources/js/admin-builder.js:1316
+msgid "Form saved"
+msgstr ""
+
+#: resources/js/admin-builder.js:1382
+msgid "Switch between the matching login and sign-up forms"
+msgstr ""
+
+#: resources/js/admin-core.js:267
+#: resources/js/admin-core.js:312
+msgid "Something went wrong. Please try again."
+msgstr ""
+
+#: resources/js/admin-core.js:356
+#: resources/js/admin-core.js:368
+#: resources/js/admin-core.js:460
+#: resources/js/admin-templates.js:209
+#: resources/js/upsell.js:133
+#: resources/js/upsell.js:151
+msgid "Close"
+msgstr ""
+
+#: resources/js/admin-core.js:431
+msgid "Confirm"
+msgstr ""
+
+#: resources/js/admin-core.js:681
+#: resources/js/admin-pages.js:168
+#: resources/js/admin-pages.js:325
+msgid "Unconfirmed"
+msgstr ""
+
+#: resources/js/admin-core.js:748
+msgid "Copied to clipboard"
+msgstr ""
+
+#: resources/js/admin-pages-2.js:29
+msgid "Invoice, transaction or member"
+msgstr ""
+
+#: resources/js/admin-pages-2.js:31
+#: resources/js/admin-pages.js:322
+#: resources/js/admin-templates.js:327
+msgid "All"
+msgstr ""
+
+#: resources/js/admin-pages-2.js:41
+msgid "All methods"
+msgstr ""
+
+#: resources/js/admin-pages-2.js:47
+msgid "Every charge, renewal and refund."
+msgstr ""
+
+#: resources/js/admin-pages-2.js:67
+msgid "Collected"
+msgstr ""
+
+#. translators: %d: number of payments
+#: resources/js/admin-pages-2.js:79
+#: resources/js/admin-pages-2.js:125
+#, js-format
+msgid "%d payment"
+msgid_plural "%d payments"
+msgstr[0] ""
+msgstr[1] ""
+
+#: resources/js/admin-pages-2.js:96
+msgid "Once members pay for a plan, the payments show up here."
+msgstr ""
+
+#: resources/js/admin-pages-2.js:115
+#: resources/js/admin-pages-2.js:159
+msgid "Method"
+msgstr ""
+
+#. translators: 1: current page, 2: number of pages
+#: resources/js/admin-pages-2.js:137
+#: resources/js/admin-pages.js:374
+#, js-format
+msgid "Page %1$d of %2$d"
+msgstr ""
+
+#: resources/js/admin-pages-2.js:160
+msgid "Created"
+msgstr ""
+
+#: resources/js/admin-pages-2.js:162
+msgid "Transaction"
+msgstr ""
+
+#: resources/js/admin-pages-2.js:163
+#: resources/js/admin-pages.js:1279
+msgid "Type"
+msgstr ""
+
+#: resources/js/admin-pages-2.js:163
+msgid "Renewal"
+msgstr ""
+
+#: resources/js/admin-pages-2.js:163
+msgid "First payment"
+msgstr ""
+
+#: resources/js/admin-pages-2.js:167
+msgid "Mark as paid"
+msgstr ""
+
+#: resources/js/admin-pages-2.js:168
+msgid "Payment marked as paid. The membership is active."
+msgstr ""
+
+#: resources/js/admin-pages-2.js:171
+msgid "Payment cancelled"
+msgstr ""
+
+#: resources/js/admin-pages-2.js:175
+#: resources/js/admin-pages-2.js:176
+msgid "Refund"
+msgstr ""
+
+#: resources/js/admin-pages-2.js:176
+msgid "Refund this payment?"
+msgstr ""
+
+#: resources/js/admin-pages-2.js:176
+msgid "The money is sent back through the payment provider and the membership ends."
+msgstr ""
+
+#: resources/js/admin-pages-2.js:176
+msgid "Send the money back yourself; this marks it refunded and ends the membership."
+msgstr ""
+
+#: resources/js/admin-pages-2.js:178
+msgid "Payment refunded"
+msgstr ""
+
+#: resources/js/admin-pages-2.js:191
+msgid "Private note"
+msgstr ""
+
+#: resources/js/admin-pages-2.js:194
+msgid "Save note"
+msgstr ""
+
+#: resources/js/admin-pages-2.js:196
+msgid "Note saved"
+msgstr ""
+
+#: resources/js/admin-pages-2.js:230
+msgid "Your login and sign-up forms. Click a form to edit it."
+msgstr ""
+
+#: resources/js/admin-pages-2.js:243
+msgid "No forms yet"
+msgstr ""
+
+#: resources/js/admin-pages-2.js:243
+msgid "Start with a template — you get a login and a sign-up form that match."
+msgstr ""
+
+#: resources/js/admin-pages-2.js:243
+#: resources/js/admin-templates.js:119
+msgid "Create a form"
+msgstr ""
+
+#: resources/js/admin-pages-2.js:268
+msgid "Live on"
+msgstr ""
+
+#: resources/js/admin-pages-2.js:270
+msgid "Not on any page yet"
+msgstr ""
+
+#: resources/js/admin-pages-2.js:281
+msgid "Views"
+msgstr ""
+
+#: resources/js/admin-pages-2.js:282
+#: resources/js/admin-pages.js:710
+msgid "Logins"
+msgstr ""
+
+#: resources/js/admin-pages-2.js:282
+msgid "Sign-ups"
+msgstr ""
+
+#: resources/js/admin-pages-2.js:283
+msgid "Conversion"
+msgstr ""
+
+#: resources/js/admin-pages-2.js:287
+#: resources/js/admin-pages-2.js:510
+#: resources/js/admin-pages.js:1132
+#: resources/js/admin-templates.js:563
+msgid "Edit"
+msgstr ""
+
+#. translators: %s: form type, login or sign-up
+#: resources/js/admin-pages-2.js:291
+#, js-format
+msgid "Edit the matching %s form"
+msgstr ""
+
+#: resources/js/admin-pages-2.js:291
+msgid "login"
+msgstr ""
+
+#: resources/js/admin-pages-2.js:291
+msgid "sign-up"
+msgstr ""
+
+#: resources/js/admin-pages-2.js:295
+msgid "Copy shortcode"
+msgstr ""
+
+#: resources/js/admin-pages-2.js:300
+msgid "Form duplicated"
+msgstr ""
+
+#: resources/js/admin-pages-2.js:305
+msgid "Delete this form?"
+msgstr ""
+
+#. translators: %s: page title
+#: resources/js/admin-pages-2.js:305
+#, js-format
+msgid "It is on “%s”. That page will show nothing."
+msgstr ""
+
+#: resources/js/admin-pages-2.js:305
+msgid "It is not used on any page."
+msgstr ""
+
+#: resources/js/admin-pages-2.js:344
+msgid "Save rules"
+msgstr ""
+
+#: resources/js/admin-pages-2.js:345
+msgid "Decide who can see what. Rules apply to whole sections; single posts can be set in their editor."
+msgstr ""
+
+#: resources/js/admin-pages-2.js:345
+msgid "Add rule"
+msgstr ""
+
+#: resources/js/admin-pages-2.js:351
+msgid "Protected one by one"
+msgstr ""
+
+#: resources/js/admin-pages-2.js:351
+msgid "Posts and pages with their own setting in the “Who can see this?” box."
+msgstr ""
+
+#: resources/js/admin-pages-2.js:352
+msgid "Protect part of a page"
+msgstr ""
+
+#: resources/js/admin-pages-2.js:352
+msgid "Wrap any content in this shortcode."
+msgstr ""
+
+#: resources/js/admin-pages-2.js:353
+msgid "Only Pro members see this."
+msgstr ""
+
+#: resources/js/admin-pages-2.js:354
+msgid "Options: plans=\"slug,slug\", roles=\"editor\", show_to=\"guests\" (only logged-out visitors), teaser=\"yes\"."
+msgstr ""
+
+#: resources/js/admin-pages-2.js:362
+msgid "No rules yet"
+msgstr ""
+
+#: resources/js/admin-pages-2.js:362
+msgid "For example: lock every post in the “Premium” category for Pro members."
+msgstr ""
+
+#: resources/js/admin-pages-2.js:362
+msgid "Add your first rule"
+msgstr ""
+
+#: resources/js/admin-pages-2.js:378
+msgid "Lock"
+msgstr ""
+
+#: resources/js/admin-pages-2.js:379
+msgid "every"
+msgstr ""
+
+#: resources/js/admin-pages-2.js:379
+msgid "everything filed under"
+msgstr ""
+
+#: resources/js/admin-pages-2.js:379
+msgid "every page whose address contains"
+msgstr ""
+
+#: resources/js/admin-pages-2.js:379
+msgid "the whole site"
+msgstr ""
+
+#: resources/js/admin-pages-2.js:406
+msgid "for"
+msgstr ""
+
+#: resources/js/admin-pages-2.js:407
+msgid "logged-in members"
+msgstr ""
+
+#: resources/js/admin-pages-2.js:407
+msgid "members of plans"
+msgstr ""
+
+#: resources/js/admin-pages-2.js:407
+msgid "these roles"
+msgstr ""
+
+#: resources/js/admin-pages-2.js:407
+msgid "logged-out visitors only"
+msgstr ""
+
+#: resources/js/admin-pages-2.js:417
+msgid "Terms"
+msgstr ""
+
+#: resources/js/admin-pages-2.js:419
+msgid "No terms yet."
+msgstr ""
+
+#: resources/js/admin-pages-2.js:419
+msgid "None selected means any term."
+msgstr ""
+
+#: resources/js/admin-pages-2.js:424
+msgid "None selected means any active plan."
+msgstr ""
+
+#: resources/js/admin-pages-2.js:427
+#: resources/js/admin-pages-2.js:505
+#: resources/js/admin-pages.js:713
+msgid "Roles"
+msgstr ""
+
+#: resources/js/admin-pages-2.js:434
+msgid "See a teaser and join box"
+msgstr ""
+
+#: resources/js/admin-pages-2.js:439
+msgid "Redirect to"
+msgstr ""
+
+#: resources/js/admin-pages-2.js:441
+msgid "Login or pricing page"
+msgstr ""
+
+#: resources/js/admin-pages-2.js:443
+msgid "Custom message"
+msgstr ""
+
+#: resources/js/admin-pages-2.js:445
+msgid "Optional"
+msgstr ""
+
+#: resources/js/admin-pages-2.js:454
+msgid "Rule name"
+msgstr ""
+
+#: resources/js/admin-pages-2.js:458
+msgid "On / off"
+msgstr ""
+
+#: resources/js/admin-pages-2.js:462
+msgid "Delete rule"
+msgstr ""
+
+#: resources/js/admin-pages-2.js:477
+msgid "New rule"
+msgstr ""
+
+#: resources/js/admin-pages-2.js:490
+msgid "Rules saved"
+msgstr ""
+
+#: resources/js/admin-pages-2.js:500
+msgid "Nothing yet. Open a post and use the “Who can see this?” box in the sidebar."
+msgstr ""
+
+#: resources/js/admin-pages-2.js:505
+msgid "Logged-in"
+msgstr ""
+
+#: resources/js/admin-pages-2.js:505
+msgid "Guests only"
+msgstr ""
+
+#: resources/js/admin-pages-2.js:509
+msgid "View"
+msgstr ""
+
+#: resources/js/admin-pages-2.js:542
+msgid "Email preview"
+msgstr ""
+
+#: resources/js/admin-pages-2.js:544
+msgid "Save emails"
+msgstr ""
+
+#: resources/js/admin-pages-2.js:545
+msgid "Every message Memzu sends, in your words and your brand color."
+msgstr ""
+
+#: resources/js/admin-pages-2.js:545
+#: resources/js/admin-pages-2.js:673
+msgid "Sender & branding"
+msgstr ""
+
+#: resources/js/admin-pages-2.js:552
+msgid "Billing"
+msgstr ""
+
+#: resources/js/admin-pages-2.js:552
+msgid "To you (admin)"
+msgstr ""
+
+#: resources/js/admin-pages-2.js:560
+msgid "On"
+msgstr ""
+
+#: resources/js/admin-pages-2.js:560
+msgid "Off"
+msgstr ""
+
+#: resources/js/admin-pages-2.js:615
+msgid "Sent to the site admin."
+msgstr ""
+
+#: resources/js/admin-pages-2.js:615
+msgid "Sent to the member."
+msgstr ""
+
+#: resources/js/admin-pages-2.js:616
+msgid "Send this email"
+msgstr ""
+
+#: resources/js/admin-pages-2.js:622
+msgid "Subject"
+msgstr ""
+
+#: resources/js/admin-pages-2.js:623
+msgid "Message"
+msgstr ""
+
+#: resources/js/admin-pages-2.js:623
+msgid "Plain text with line breaks. Basic HTML like <strong> works too."
+msgstr ""
+
+#: resources/js/admin-pages-2.js:624
+msgid "Insert a variable"
+msgstr ""
+
+#: resources/js/admin-pages-2.js:626
+msgid "Reset to default"
+msgstr ""
+
+#: resources/js/admin-pages-2.js:632
+msgid "Send me a test"
+msgstr ""
+
+#. translators: %s: email address
+#: resources/js/admin-pages-2.js:638
+#, js-format
+msgid "Test sent to %s"
+msgstr ""
+
+#: resources/js/admin-pages-2.js:638
+msgid "WordPress could not send the email. Check your mail setup."
+msgstr ""
+
+#: resources/js/admin-pages-2.js:664
+msgid "Emails saved"
+msgstr ""
+
+#: resources/js/admin-pages-2.js:677
+msgid "From name"
+msgstr ""
+
+#: resources/js/admin-pages-2.js:680
+msgid "From email"
+msgstr ""
+
+#: resources/js/admin-pages-2.js:684
+msgid "Logo"
+msgstr ""
+
+#: resources/js/admin-pages-2.js:686
+msgid "Shown at the top of every email and invoice."
+msgstr ""
+
+#: resources/js/admin-pages-2.js:687
+msgid "Footer"
+msgstr ""
+
+#: resources/js/admin-pages-2.js:689
+msgid "Company name, address, unsubscribe note…"
+msgstr ""
+
+#: resources/js/admin-pages-2.js:699
+msgid "Branding saved"
+msgstr ""
+
+#: resources/js/admin-pages-2.js:722
+#: resources/js/admin-templates.js:371
+msgid "Choose"
+msgstr ""
+
+#: resources/js/admin-pages-2.js:726
+msgid "Choose an image"
+msgstr ""
+
+#: resources/js/admin-pages-2.js:749
+msgid "How registration, login, payments and member areas behave."
+msgstr ""
+
+#: resources/js/admin-pages-2.js:753
+msgid "General"
+msgstr ""
+
+#: resources/js/admin-pages-2.js:754
+msgid "Registration"
+msgstr ""
+
+#: resources/js/admin-pages-2.js:756
+msgid "Account & profiles"
+msgstr ""
+
+#: resources/js/admin-pages-2.js:759
+#: resources/js/admin-pages-2.js:1024
+msgid "Locked content"
+msgstr ""
+
+#: resources/js/admin-pages-2.js:790
+msgid "Settings saved"
+msgstr ""
+
+#: resources/js/admin-pages-2.js:798
+msgid "You have unsaved changes"
+msgstr ""
+
+#: resources/js/admin-pages-2.js:854
+msgid "Show"
+msgstr ""
+
+#: resources/js/admin-pages-2.js:871
+msgid "Check connection"
+msgstr ""
+
+#: resources/js/admin-pages-2.js:887
+msgid "Connected. Your keys work."
+msgstr ""
+
+#: resources/js/admin-pages-2.js:891
+msgid "Could not connect."
+msgstr ""
+
+#: resources/js/admin-pages-2.js:913
+msgid "Login, sign-up, account and other member pages"
+msgstr ""
+
+#: resources/js/admin-pages-2.js:913
+msgid "are chosen on the Pages screen."
+msgstr ""
+
+#: resources/js/admin-pages-2.js:916
+msgid "Look & feel"
+msgstr ""
+
+#: resources/js/admin-pages-2.js:917
+msgid "Brand color"
+msgstr ""
+
+#: resources/js/admin-pages-2.js:919
+msgid "Used by forms, buttons, emails and invoices unless a form sets its own."
+msgstr ""
+
+#: resources/js/admin-pages-2.js:920
+msgid "Motion effects on the site"
+msgstr ""
+
+#: resources/js/admin-pages-2.js:920
+msgid "Smooth entrances, tilting member card and success bursts. Visitors who prefer reduced motion never see them."
+msgstr ""
+
+#: resources/js/admin-pages-2.js:926
+#: resources/js/admin-pages.js:163
+#: resources/js/admin-pages.js:199
+msgid "Signups"
+msgstr ""
+
+#: resources/js/admin-pages-2.js:927
+msgid "Anyone can register"
+msgstr ""
+
+#: resources/js/admin-pages-2.js:927
+msgid "Turn off to close signups. Admins can still add members."
+msgstr ""
+
+#: resources/js/admin-pages-2.js:928
+msgid "New accounts"
+msgstr ""
+
+#: resources/js/admin-pages-2.js:929
+msgid "Are approved right away"
+msgstr ""
+
+#: resources/js/admin-pages-2.js:930
+msgid "Must confirm their email"
+msgstr ""
+
+#: resources/js/admin-pages-2.js:931
+msgid "Wait for admin approval"
+msgstr ""
+
+#: resources/js/admin-pages-2.js:932
+msgid "Confirm email, then admin approval"
+msgstr ""
+
+#: resources/js/admin-pages-2.js:933
+msgid "Forms can override this."
+msgstr ""
+
+#: resources/js/admin-pages-2.js:934
+#: resources/js/admin-pages-2.js:993
+msgid "Default role"
+msgstr ""
+
+#: resources/js/admin-pages-2.js:935
+msgid "Log members in after they register"
+msgstr ""
+
+#: resources/js/admin-pages-2.js:936
+msgid "After registering, go to"
+msgstr ""
+
+#: resources/js/admin-pages-2.js:936
+msgid "Empty = account page."
+msgstr ""
+
+#: resources/js/admin-pages-2.js:937
+msgid "Usernames for forms without a username field"
+msgstr ""
+
+#: resources/js/admin-pages-2.js:937
+msgid "From the email (anna@… → anna)"
+msgstr ""
+
+#: resources/js/admin-pages-2.js:937
+msgid "From the name (anna.lee)"
+msgstr ""
+
+#: resources/js/admin-pages-2.js:938
+msgid "Message while waiting for approval"
+msgstr ""
+
+#: resources/js/admin-pages-2.js:940
+msgid "Passwords"
+msgstr ""
+
+#: resources/js/admin-pages-2.js:941
+msgid "Minimum strength"
+msgstr ""
+
+#: resources/js/admin-pages-2.js:941
+msgid "Any (8+ characters)"
+msgstr ""
+
+#: resources/js/admin-pages-2.js:941
+msgid "Okay (recommended)"
+msgstr ""
+
+#: resources/js/admin-pages-2.js:945
+msgid "Spam protection"
+msgstr ""
+
+#: resources/js/admin-pages-2.js:945
+msgid "Applies to registration."
+msgstr ""
+
+#: resources/js/admin-pages-2.js:946
+msgid "Too-fast submission check"
+msgstr ""
+
+#: resources/js/admin-pages-2.js:946
+msgid "Blocks forms filled in under 3 seconds."
+msgstr ""
+
+#: resources/js/admin-pages-2.js:948
+msgid "Notifications"
+msgstr ""
+
+#: resources/js/admin-pages-2.js:949
+msgid "Email me about new members"
+msgstr ""
+
+#: resources/js/admin-pages-2.js:950
+msgid "Send admin emails to"
+msgstr ""
+
+#: resources/js/admin-pages-2.js:950
+msgid "Empty = the site admin email."
+msgstr ""
+
+#: resources/js/admin-pages-2.js:956
+msgid "Logging in"
+msgstr ""
+
+#: resources/js/admin-pages-2.js:957
+msgid "Members log in with"
+msgstr ""
+
+#: resources/js/admin-pages-2.js:957
+msgid "Email only"
+msgstr ""
+
+#: resources/js/admin-pages-2.js:957
+msgid "Username only"
+msgstr ""
+
+#: resources/js/admin-pages-2.js:958
+msgid "“Keep me logged in” is ticked by default"
+msgstr ""
+
+#: resources/js/admin-pages-2.js:959
+msgid "Empty = account page for members, dashboard for staff."
+msgstr ""
+
+#: resources/js/admin-pages-2.js:960
+msgid "After logout, go to"
+msgstr ""
+
+#: resources/js/admin-pages-2.js:962
+msgid "Brute-force protection"
+msgstr ""
+
+#: resources/js/admin-pages-2.js:963
+msgid "Limit failed login attempts"
+msgstr ""
+
+#: resources/js/admin-pages-2.js:963
+msgid "Works on every login form, including wp-login.php."
+msgstr ""
+
+#: resources/js/admin-pages-2.js:964
+msgid "Attempts allowed"
+msgstr ""
+
+#: resources/js/admin-pages-2.js:964
+msgid "Lockout (minutes)"
+msgstr ""
+
+#: resources/js/admin-pages-2.js:966
+msgid "WordPress screens"
+msgstr ""
+
+#: resources/js/admin-pages-2.js:967
+msgid "Use my login page instead of wp-login.php"
+msgstr ""
+
+#: resources/js/admin-pages-2.js:967
+msgid "Visitors opening wp-login.php are sent to your login page. Logout and password links keep working."
+msgstr ""
+
+#: resources/js/admin-pages-2.js:968
+msgid "Hide the admin bar for members"
+msgstr ""
+
+#: resources/js/admin-pages-2.js:968
+msgid "Staff who can write posts still see it."
+msgstr ""
+
+#: resources/js/admin-pages-2.js:969
+msgid "Keep members out of wp-admin"
+msgstr ""
+
+#: resources/js/admin-pages-2.js:969
+msgid "They land on their account page instead."
+msgstr ""
+
+#: resources/js/admin-pages-2.js:970
+msgid "Roles kept out"
+msgstr ""
+
+#: resources/js/admin-pages-2.js:979
+msgid "Show the digital membership card"
+msgstr ""
+
+#: resources/js/admin-pages-2.js:979
+msgid "A tilting card with plan, member number and dates."
+msgstr ""
+
+#: resources/js/admin-pages-2.js:980
+msgid "Members can upload a profile photo"
+msgstr ""
+
+#: resources/js/admin-pages-2.js:981
+msgid "Max photo size (KB)"
+msgstr ""
+
+#: resources/js/admin-pages-2.js:982
+msgid "Members can delete their account"
+msgstr ""
+
+#: resources/js/admin-pages-2.js:983
+msgid "Deleting works by"
+msgstr ""
+
+#: resources/js/admin-pages-2.js:983
+msgid "Request (you confirm in the Action Center)"
+msgstr ""
+
+#: resources/js/admin-pages-2.js:983
+msgid "Instantly, after entering their password"
+msgstr ""
+
+#: resources/js/admin-pages-2.js:990
+msgid "Members can hold several plans at once"
+msgstr ""
+
+#: resources/js/admin-pages-2.js:990
+msgid "Off: buying a new plan replaces the old one (upgrade / downgrade)."
+msgstr ""
+
+#: resources/js/admin-pages-2.js:991
+msgid "Send the “ending soon” reminder (days before)"
+msgstr ""
+
+#: resources/js/admin-pages-2.js:991
+msgid "0 turns reminders off. Subscriptions that renew automatically are skipped."
+msgstr ""
+
+#: resources/js/admin-pages-2.js:992
+msgid "Grace period (days)"
+msgstr ""
+
+#: resources/js/admin-pages-2.js:992
+msgid "Keep access a little longer after a membership ends."
+msgstr ""
+
+#: resources/js/admin-pages-2.js:993
+msgid "Role when no plan is left"
+msgstr ""
+
+#: resources/js/admin-pages-2.js:1004
+msgid "Currency & invoices"
+msgstr ""
+
+#: resources/js/admin-pages-2.js:1005
+msgid "Currency"
+msgstr ""
+
+#: resources/js/admin-pages-2.js:1005
+msgid "Symbol position"
+msgstr ""
+
+#: resources/js/admin-pages-2.js:1006
+msgid "Invoice prefix"
+msgstr ""
+
+#: resources/js/admin-pages-2.js:1007
+msgid "Company name on invoices"
+msgstr ""
+
+#: resources/js/admin-pages-2.js:1008
+msgid "Company details"
+msgstr ""
+
+#: resources/js/admin-pages-2.js:1008
+msgid "Address, VAT number… shown on invoices."
+msgstr ""
+
+#: resources/js/admin-pages-2.js:1009
+msgid "Checkout terms checkbox"
+msgstr ""
+
+#: resources/js/admin-pages-2.js:1009
+msgid "If filled, members must tick this before paying. Links are allowed."
+msgstr ""
+
+#: resources/js/admin-pages-2.js:1011
+msgid "PayPal balance and cards. Members renew with one click from a reminder email."
+msgstr ""
+
+#: resources/js/admin-pages-2.js:1012
+msgid "Mode"
+msgstr ""
+
+#: resources/js/admin-pages-2.js:1012
+msgid "Sandbox"
+msgstr ""
+
+#: resources/js/admin-pages-2.js:1012
+#: resources/js/admin-sitepages.js:140
+msgid "Live"
+msgstr ""
+
+#. translators: %s: currency code
+#: resources/js/admin-pages-2.js:1016
+#, js-format
+msgid "PayPal does not accept %s, so PayPal is hidden at checkout. Choose a currency PayPal supports (for example USD or EUR) to use it."
+msgstr ""
+
+#: resources/js/admin-pages-2.js:1017
+msgid "Client ID"
+msgstr ""
+
+#: resources/js/admin-pages-2.js:1017
+msgid "Secret"
+msgstr ""
+
+#: resources/js/admin-pages-2.js:1024
+msgid "What visitors without access see."
+msgstr ""
+
+#: resources/js/admin-pages-2.js:1025
+msgid "Show a teaser of the content"
+msgstr ""
+
+#: resources/js/admin-pages-2.js:1025
+msgid "The first words fade out above the join box."
+msgstr ""
+
+#: resources/js/admin-pages-2.js:1026
+msgid "Teaser length (words)"
+msgstr ""
+
+#: resources/js/admin-pages-2.js:1027
+msgid "Default message"
+msgstr ""
+
+#: resources/js/admin-pages-2.js:1027
+msgid "Empty = a friendly message that depends on why access is denied."
+msgstr ""
+
+#: resources/js/admin-pages-2.js:1028
+msgid "Hide comments on locked content"
+msgstr ""
+
+#: resources/js/admin-pages-2.js:1029
+msgid "Hide locked content in RSS feeds"
+msgstr ""
+
+#: resources/js/admin-pages-2.js:1035
+msgid "Data"
+msgstr ""
+
+#: resources/js/admin-pages-2.js:1036
+msgid "Delete all Memzu data when the plugin is deleted"
+msgstr ""
+
+#: resources/js/admin-pages-2.js:1036
+msgid "Plans, memberships, payments, forms, settings and member fields. Leave off unless you are sure."
+msgstr ""
+
+#: resources/js/admin-pages-2.js:1038
+msgid "Shortcodes"
+msgstr ""
+
+#: resources/js/admin-pages-2.js:1038
+msgid "Every Memzu screen is also available as a block."
+msgstr ""
+
+#: resources/js/admin-pages.js:66
+msgid "Nothing has happened yet."
+msgstr ""
+
+#: resources/js/admin-pages.js:85
+msgid "Good morning"
+msgstr ""
+
+#: resources/js/admin-pages.js:85
+msgid "Good afternoon"
+msgstr ""
+
+#: resources/js/admin-pages.js:85
+msgid "Good evening"
+msgstr ""
+
+#. translators: %d: number of requests
+#: resources/js/admin-pages.js:100
+#, js-format
+msgid "%d request is waiting for you in the Action Center."
+msgid_plural "%d requests are waiting for you in the Action Center."
+msgstr[0] ""
+msgstr[1] ""
+
+#: resources/js/admin-pages.js:100
+msgid "Everything is running smoothly. Here is how your community is doing."
+msgstr ""
+
+#: resources/js/admin-pages.js:102
+msgid "Open Action Center"
+msgstr ""
+
+#: resources/js/admin-pages.js:107
+msgid "Lifetime revenue"
+msgstr ""
+
+#: resources/js/admin-pages.js:108
+msgid "Revenue, last 30 days"
+msgstr ""
+
+#: resources/js/admin-pages.js:109
+msgid "Active members"
+msgstr ""
+
+#: resources/js/admin-pages.js:147
+msgid "Total members"
+msgstr ""
+
+#: resources/js/admin-pages.js:147
+msgid "All registered users"
+msgstr ""
+
+#: resources/js/admin-pages.js:148
+msgid "Paying & active"
+msgstr ""
+
+#: resources/js/admin-pages.js:148
+msgid "Members with access"
+msgstr ""
+
+#: resources/js/admin-pages.js:149
+msgid "Revenue · 30 days"
+msgstr ""
+
+#: resources/js/admin-pages.js:149
+#: resources/js/admin-pages.js:150
+msgid "vs previous 30 days"
+msgstr ""
+
+#: resources/js/admin-pages.js:150
+msgid "New signups · 30 days"
+msgstr ""
+
+#: resources/js/admin-pages.js:160
+msgid "Growth"
+msgstr ""
+
+#: resources/js/admin-pages.js:161
+msgid "Revenue and new members over the last 30 days"
+msgstr ""
+
+#: resources/js/admin-pages.js:163
+#: resources/js/admin-pages.js:198
+msgid "Revenue"
+msgstr ""
+
+#: resources/js/admin-pages.js:168
+msgid "Deletion"
+msgstr ""
+
+#: resources/js/admin-pages.js:178
+msgid "All caught up. Nothing needs your attention."
+msgstr ""
+
+#: resources/js/admin-pages.js:187
+msgid "Get set up"
+msgstr ""
+
+#. translators: 1: steps done, 2: number of steps
+#: resources/js/admin-pages.js:187
+#, js-format
+msgid "%1$d of %2$d done"
+msgstr ""
+
+#. translators: %d: number of open items
+#: resources/js/admin-pages.js:190
+#, js-format
+msgid "%d open item"
+msgid_plural "%d open items"
+msgstr[0] ""
+msgstr[1] ""
+
+#: resources/js/admin-pages.js:190
+msgid "View all"
+msgstr ""
+
+#. translators: %d: number of members
+#: resources/js/admin-pages.js:213
+#: resources/js/admin-pages.js:361
+#, js-format
+msgid "%d member"
+msgid_plural "%d members"
+msgstr[0] ""
+msgstr[1] ""
+
+#: resources/js/admin-pages.js:217
+msgid "No plans yet."
+msgstr ""
+
+#: resources/js/admin-pages.js:220
+msgid "Members by plan"
+msgstr ""
+
+#: resources/js/admin-pages.js:220
+msgid "People with access right now"
+msgstr ""
+
+#: resources/js/admin-pages.js:221
+msgid "Latest activity"
+msgstr ""
+
+#: resources/js/admin-pages.js:221
+msgid "All activity"
+msgstr ""
+
+#: resources/js/admin-pages.js:239
+msgid "Load more"
+msgstr ""
+
+#: resources/js/admin-pages.js:244
+#: resources/js/admin-pages.js:903
+msgid "Everything"
+msgstr ""
+
+#: resources/js/admin-pages.js:254
+#: resources/js/admin-pages.js:693
+msgid "Activity"
+msgstr ""
+
+#: resources/js/admin-pages.js:254
+msgid "A live log of everything that happens with your members."
+msgstr ""
+
+#: resources/js/admin-pages.js:276
+msgid "Search name, email or username"
+msgstr ""
+
+#: resources/js/admin-pages.js:277
+msgid "All plans"
+msgstr ""
+
+#: resources/js/admin-pages.js:285
+msgid "Newest first"
+msgstr ""
+
+#: resources/js/admin-pages.js:285
+msgid "Oldest first"
+msgstr ""
+
+#: resources/js/admin-pages.js:285
+msgid "Name A–Z"
+msgstr ""
+
+#: resources/js/admin-pages.js:295
+msgid "Everyone who signed up, their status, plans and history."
+msgstr ""
+
+#: resources/js/admin-pages.js:296
+msgid "Export CSV"
+msgstr ""
+
+#: resources/js/admin-pages.js:297
+#: resources/js/admin-pages.js:539
+msgid "Add member"
+msgstr ""
+
+#: resources/js/admin-pages.js:355
+msgid "No members found"
+msgstr ""
+
+#: resources/js/admin-pages.js:355
+msgid "Try another search or filter."
+msgstr ""
+
+#: resources/js/admin-pages.js:355
+msgid "New signups will show up here."
+msgstr ""
+
+#: resources/js/admin-pages.js:381
+msgid "Select all"
+msgstr ""
+
+#: resources/js/admin-pages.js:430
+#: resources/js/admin-pages.js:708
+msgid "Joined"
+msgstr ""
+
+#: resources/js/admin-pages.js:431
+#: resources/js/admin-pages.js:709
+msgid "Last login"
+msgstr ""
+
+#. translators: %d: number of selected members
+#: resources/js/admin-pages.js:455
+#, js-format
+msgid "%d selected"
+msgid_plural "%d selected"
+msgstr[0] ""
+msgstr[1] ""
+
+#. translators: %d: number of members
+#: resources/js/admin-pages.js:463
+#, js-format
+msgid "%d member updated"
+msgid_plural "%d members updated"
+msgstr[0] ""
+msgstr[1] ""
+
+#: resources/js/admin-pages.js:470
+#: resources/js/admin-pages.js:980
+msgid "Approve"
+msgstr ""
+
+#: resources/js/admin-pages.js:473
+#: resources/js/admin-pages.js:483
+#: resources/js/admin-pages.js:828
+msgid "Give plan"
+msgstr ""
+
+#: resources/js/admin-pages.js:476
+#: resources/js/admin-pages.js:818
+msgid "Give a plan"
+msgstr ""
+
+#: resources/js/admin-pages.js:477
+msgid "The selected members get this plan right away, without paying."
+msgstr ""
+
+#: resources/js/admin-pages.js:488
+msgid "Suspend"
+msgstr ""
+
+#: resources/js/admin-pages.js:492
+msgid "Delete these members?"
+msgstr ""
+
+#: resources/js/admin-pages.js:492
+msgid "Their accounts and memberships are removed. Content they wrote moves to you. This cannot be undone."
+msgstr ""
+
+#: resources/js/admin-pages.js:498
+msgid "Clear selection"
+msgstr ""
+
+#: resources/js/admin-pages.js:511
+msgid "They get an email with a link to choose their password."
+msgstr ""
+
+#: resources/js/admin-pages.js:522
+msgid "Role"
+msgstr ""
+
+#: resources/js/admin-pages.js:527
+msgid "No plan"
+msgstr ""
+
+#: resources/js/admin-pages.js:533
+msgid "Send a welcome email"
+msgstr ""
+
+#: resources/js/admin-pages.js:543
+msgid "Member added"
+msgstr ""
+
+#: resources/js/admin-pages.js:645
+msgid "Status updated"
+msgstr ""
+
+#: resources/js/admin-pages.js:663
+msgid "This member asked for their account to be deleted."
+msgstr ""
+
+#: resources/js/admin-pages.js:664
+#: resources/js/admin-pages.js:1006
+#: resources/js/upsell.js:304
+msgid "Dismiss"
+msgstr ""
+
+#: resources/js/admin-pages.js:672
+msgid "Resend confirmation"
+msgstr ""
+
+#: resources/js/admin-pages.js:673
+#: resources/js/admin-pages.js:987
+msgid "Confirmation email sent"
+msgstr ""
+
+#: resources/js/admin-pages.js:675
+msgid "Send password reset"
+msgstr ""
+
+#: resources/js/admin-pages.js:676
+msgid "Reset link sent"
+msgstr ""
+
+#: resources/js/admin-pages.js:678
+msgid "Log out everywhere"
+msgstr ""
+
+#: resources/js/admin-pages.js:679
+msgid "Sessions ended"
+msgstr ""
+
+#: resources/js/admin-pages.js:682
+msgid "Edit in WordPress"
+msgstr ""
+
+#. translators: %d: number of plans
+#: resources/js/admin-pages.js:690
+#, js-format
+msgid "Plans (%d)"
+msgstr ""
+
+#. translators: %d: number of payments
+#: resources/js/admin-pages.js:692
+#, js-format
+msgid "Payments (%d)"
+msgstr ""
+
+#. translators: %d: number of notes
+#: resources/js/admin-pages.js:695
+#, js-format
+msgid "Notes (%d)"
+msgstr ""
+
+#: resources/js/admin-pages.js:711
+msgid "Email confirmed"
+msgstr ""
+
+#: resources/js/admin-pages.js:712
+msgid "Signed up with"
+msgstr ""
+
+#: resources/js/admin-pages.js:714
+msgid "Profile complete"
+msgstr ""
+
+#: resources/js/admin-pages.js:724
+msgid "Profile fields"
+msgstr ""
+
+#: resources/js/admin-pages.js:727
+msgid "Open"
+msgstr ""
+
+#: resources/js/admin-pages.js:730
+msgid "No extra profile information."
+msgstr ""
+
+#: resources/js/admin-pages.js:751
+msgid "Write a private note about this member…"
+msgstr ""
+
+#: resources/js/admin-pages.js:753
+msgid "Add note"
+msgstr ""
+
+#: resources/js/admin-pages.js:756
+msgid "Note added"
+msgstr ""
+
+#: resources/js/admin-pages.js:774
+#: resources/js/admin-pages.js:781
+msgid "Extend"
+msgstr ""
+
+#: resources/js/admin-pages.js:777
+msgid "Extend membership"
+msgstr ""
+
+#: resources/js/admin-pages.js:778
+msgid "Add days"
+msgstr ""
+
+#: resources/js/admin-pages.js:787
+msgid "Cancel this membership?"
+msgstr ""
+
+#: resources/js/admin-pages.js:787
+msgid "The member keeps access until the end of the paid period. Subscriptions stop renewing."
+msgstr ""
+
+#: resources/js/admin-pages.js:787
+msgid "Access ends now."
+msgstr ""
+
+#: resources/js/admin-pages.js:787
+msgid "Cancel membership"
+msgstr ""
+
+#: resources/js/admin-pages.js:794
+msgid "Activate"
+msgstr ""
+
+#: resources/js/admin-pages.js:797
+msgid "Remove record"
+msgstr ""
+
+#: resources/js/admin-pages.js:798
+msgid "Remove this membership record?"
+msgstr ""
+
+#: resources/js/admin-pages.js:798
+#: resources/js/admin-pages.js:1262
+msgid "Remove"
+msgstr ""
+
+#: resources/js/admin-pages.js:808
+msgid "Not started"
+msgstr ""
+
+#: resources/js/admin-pages.js:815
+msgid "No memberships yet."
+msgstr ""
+
+#: resources/js/admin-pages.js:825
+msgid "Ends (optional)"
+msgstr ""
+
+#: resources/js/admin-pages.js:832
+msgid "Plan given"
+msgstr ""
+
+#: resources/js/admin-pages.js:841
+msgid "Leave the date empty to use the plan’s normal length."
+msgstr ""
+
+#: resources/js/admin-pages.js:845
+msgid "Membership updated"
+msgstr ""
+
+#: resources/js/admin-pages.js:858
+#: resources/js/admin-pages.js:859
+msgid "Delete member"
+msgstr ""
+
+#: resources/js/admin-pages.js:859
+msgid "Delete this member?"
+msgstr ""
+
+#: resources/js/admin-pages.js:859
+msgid "Their account, memberships and activity are removed. Payments stay for your records."
+msgstr ""
+
+#: resources/js/admin-pages.js:864
+msgid "Member deleted"
+msgstr ""
+
+#: resources/js/admin-pages.js:887
+msgid "Approvals, unconfirmed emails and deletion requests in one queue."
+msgstr ""
+
+#: resources/js/admin-pages.js:887
+msgid "Shortcuts: J / K to move · A approve · R reject"
+msgstr ""
+
+#: resources/js/admin-pages.js:892
+msgid "Approvals"
+msgstr ""
+
+#: resources/js/admin-pages.js:892
+msgid "Needs approval"
+msgstr ""
+
+#: resources/js/admin-pages.js:893
+msgid "Unconfirmed emails"
+msgstr ""
+
+#: resources/js/admin-pages.js:894
+msgid "Deletion requests"
+msgstr ""
+
+#: resources/js/admin-pages.js:894
+msgid "Wants account deleted"
+msgstr ""
+
+#: resources/js/admin-pages.js:925
+msgid "All clear!"
+msgstr ""
+
+#: resources/js/admin-pages.js:925
+msgid "Nothing is waiting for you. New requests will appear here."
+msgstr ""
+
+#: resources/js/admin-pages.js:981
+#: resources/js/admin-pages.js:991
+msgid "Reject"
+msgstr ""
+
+#: resources/js/admin-pages.js:985
+msgid "Resend email"
+msgstr ""
+
+#: resources/js/admin-pages.js:990
+msgid "Approve anyway"
+msgstr ""
+
+#: resources/js/admin-pages.js:998
+msgid "Delete this account?"
+msgstr ""
+
+#: resources/js/admin-pages.js:998
+#: resources/js/admin-pages.js:1329
+msgid "This cannot be undone."
+msgstr ""
+
+#: resources/js/admin-pages.js:1010
+msgid "Details"
+msgstr ""
+
+#: resources/js/admin-pages.js:1068
+msgid "Free and paid memberships. Drag cards to change their order on the pricing page."
+msgstr ""
+
+#: resources/js/admin-pages.js:1069
+#: resources/js/admin-sitepages.js:17
+msgid "Pricing page"
+msgstr ""
+
+#: resources/js/admin-pages.js:1093
+msgid "Create a plan"
+msgstr ""
+
+#: resources/js/admin-pages.js:1101
+msgid "One-time"
+msgstr ""
+
+#: resources/js/admin-pages.js:1106
+msgid "Not on sale"
+msgstr ""
+
+#: resources/js/admin-pages.js:1111
+msgid "Featured"
+msgstr ""
+
+#: resources/js/admin-pages.js:1113
+msgid "Archived"
+msgstr ""
+
+#: resources/js/admin-pages.js:1119
+msgid "No description yet."
+msgstr ""
+
+#. translators: %s: user role name
+#: resources/js/admin-pages.js:1122
+#, js-format
+msgid "Role: %s"
+msgstr ""
+
+#. translators: %d: number of features
+#: resources/js/admin-pages.js:1124
+#, js-format
+msgid "%d feature"
+msgid_plural "%d features"
+msgstr[0] ""
+msgstr[1] ""
+
+#: resources/js/admin-pages.js:1128
+msgid "active"
+msgstr ""
+
+#: resources/js/admin-pages.js:1129
+msgid "Copy checkout link"
+msgstr ""
+
+#: resources/js/admin-pages.js:1162
+msgid "Order saved"
+msgstr ""
+
+#: resources/js/admin-pages.js:1198
+msgid "day"
+msgstr ""
+
+#: resources/js/admin-pages.js:1198
+msgid "week"
+msgstr ""
+
+#: resources/js/admin-pages.js:1198
+msgid "month"
+msgstr ""
+
+#: resources/js/admin-pages.js:1198
+msgid "year"
+msgstr ""
+
+#. translators: 1: number, 2: period such as days or months
+#: resources/js/admin-pages.js:1199
+#, js-format
+msgid "for %1$d %2$s"
+msgstr ""
+
+#: resources/js/admin-pages.js:1206
+msgid "A short description of what members get."
+msgstr ""
+
+#: resources/js/admin-pages.js:1209
+msgid "Add features on the left"
+msgstr ""
+
+#: resources/js/admin-pages.js:1220
+msgid "Free plans are great for a community tier or a lead magnet. Members join instantly."
+msgstr ""
+
+#: resources/js/admin-pages.js:1223
+msgid "Price"
+msgstr ""
+
+#: resources/js/admin-pages.js:1239
+msgid "Day(s)"
+msgstr ""
+
+#: resources/js/admin-pages.js:1239
+msgid "Week(s)"
+msgstr ""
+
+#: resources/js/admin-pages.js:1239
+msgid "Month(s)"
+msgstr ""
+
+#: resources/js/admin-pages.js:1239
+msgid "Year(s)"
+msgstr ""
+
+#: resources/js/admin-pages.js:1243
+msgid "Lifetime access"
+msgstr ""
+
+#: resources/js/admin-pages.js:1248
+msgid "Turn off to give access for a fixed time."
+msgstr ""
+
+#: resources/js/admin-pages.js:1271
+msgid "Name"
+msgstr ""
+
+#: resources/js/admin-pages.js:1274
+msgid "e.g. Pro"
+msgstr ""
+
+#: resources/js/admin-pages.js:1291
+msgid "Features"
+msgstr ""
+
+#: resources/js/admin-pages.js:1291
+msgid "Add feature"
+msgstr ""
+
+#: resources/js/admin-pages.js:1304
+msgid "Highlight as most popular"
+msgstr ""
+
+#: resources/js/admin-pages.js:1308
+msgid "Show on the pricing page"
+msgstr ""
+
+#: resources/js/admin-pages.js:1310
+msgid "Hidden plans still work with a direct checkout link."
+msgstr ""
+
+#: resources/js/admin-pages.js:1311
+msgid "Accept new members"
+msgstr ""
+
+#: resources/js/admin-pages.js:1313
+msgid "Archived plans keep existing members."
+msgstr ""
+
+#: resources/js/admin-pages.js:1315
+msgid "Give members this role"
+msgstr ""
+
+#: resources/js/admin-pages.js:1315
+msgid "Keep their current role"
+msgstr ""
+
+#: resources/js/admin-pages.js:1319
+msgid "Added while the membership is active and removed when it ends."
+msgstr ""
+
+#: resources/js/admin-pages.js:1320
+msgid "After purchase, send members to"
+msgstr ""
+
+#: resources/js/admin-pages.js:1322
+msgid "Account page (default)"
+msgstr ""
+
+#: resources/js/admin-pages.js:1326
+msgid "Save plan"
+msgstr ""
+
+#: resources/js/admin-pages.js:1326
+msgid "Create plan"
+msgstr ""
+
+#: resources/js/admin-pages.js:1329
+msgid "Delete this plan?"
+msgstr ""
+
+#: resources/js/admin-pages.js:1329
+msgid "It has members, so it will be archived instead: current members keep access, nobody new can join."
+msgstr ""
+
+#: resources/js/admin-pages.js:1334
+msgid "Plan archived"
+msgstr ""
+
+#: resources/js/admin-pages.js:1334
+msgid "Plan deleted"
+msgstr ""
+
+#: resources/js/admin-pages.js:1347
+msgid "Edit plan"
+msgstr ""
+
+#: resources/js/admin-pages.js:1349
+msgid "Live preview"
+msgstr ""
+
+#: resources/js/admin-pages.js:1359
+msgid "Give the plan a name."
+msgstr ""
+
+#: resources/js/admin-pages.js:1367
+msgid "Plan saved"
+msgstr ""
+
+#: resources/js/admin-pages.js:1367
+msgid "Plan created"
+msgstr ""
+
+#: resources/js/admin-pages.js:1406
+msgid "Design your forms"
+msgstr ""
+
+#: resources/js/admin-pages.js:1406
+msgid "Drag fields into place and pick a style."
+msgstr ""
+
+#: resources/js/admin-pages.js:1407
+msgid "Create plans"
+msgstr ""
+
+#: resources/js/admin-pages.js:1407
+msgid "Free or paid."
+msgstr ""
+
+#: resources/js/admin-pages.js:1408
+msgid "Connect payments"
+msgstr ""
+
+#: resources/js/admin-pages.js:1408
+msgid "Connect your PayPal account."
+msgstr ""
+
+#: resources/js/admin-pages.js:1409
+msgid "Protect content"
+msgstr ""
+
+#: resources/js/admin-pages.js:1409
+msgid "Lock posts, categories or whole sections."
+msgstr ""
+
+#: resources/js/admin-pages.js:1414
+msgid "Welcome to Memzu"
+msgstr ""
+
+#: resources/js/admin-pages.js:1415
+msgid "Your login, registration, account, pricing and checkout pages are ready. Here is what to do next."
+msgstr ""
+
+#: resources/js/admin-pages.js:1419
+msgid "Go to the dashboard"
+msgstr ""
+
+#: resources/js/admin-sitepages.js:14
+msgid "Where members sign in. Every login link on the site points here."
+msgstr ""
+
+#: resources/js/admin-sitepages.js:15
+#: resources/js/admin-templates.js:620
+msgid "Sign-up page"
+msgstr ""
+
+#: resources/js/admin-sitepages.js:15
+msgid "Where visitors create an account. Every “Sign up” link points here."
+msgstr ""
+
+#: resources/js/admin-sitepages.js:16
+msgid "Members edit their profile, plans and payments here."
+msgstr ""
+
+#: resources/js/admin-sitepages.js:17
+msgid "Lists your membership plans."
+msgstr ""
+
+#: resources/js/admin-sitepages.js:18
+msgid "Checkout page"
+msgstr ""
+
+#: resources/js/admin-sitepages.js:18
+msgid "Where members pay for a plan."
+msgstr ""
+
+#: resources/js/admin-sitepages.js:26
+msgid "Create missing pages"
+msgstr ""
+
+#: resources/js/admin-sitepages.js:28
+msgid "Pick which page of your site does each job. Memzu puts the right form or shortcode on it for you."
+msgstr ""
+
+#: resources/js/admin-sitepages.js:47
+msgid "Missing pages created"
+msgstr ""
+
+#: resources/js/admin-sitepages.js:81
+msgid "Login & sign-up"
+msgstr ""
+
+#: resources/js/admin-sitepages.js:82
+msgid "Member area"
+msgstr ""
+
+#: resources/js/admin-sitepages.js:93
+msgid "Tip: you can also put any form on any page with its shortcode. Find it on the Forms screen."
+msgstr ""
+
+#: resources/js/admin-sitepages.js:113
+msgid "View page"
+msgstr ""
+
+#. translators: %s: example page title
+#: resources/js/admin-sitepages.js:117
+#, js-format
+msgid "Page title, e.g. %s"
+msgstr ""
+
+#: resources/js/admin-sitepages.js:134
+msgid "Not set"
+msgstr ""
+
+#: resources/js/admin-sitepages.js:136
+msgid "Form missing"
+msgstr ""
+
+#: resources/js/admin-sitepages.js:136
+msgid "Shortcode missing"
+msgstr ""
+
+#: resources/js/admin-sitepages.js:138
+msgid "Not published"
+msgstr ""
+
+#: resources/js/admin-sitepages.js:148
+msgid "Fix it"
+msgstr ""
+
+#: resources/js/admin-sitepages.js:152
+msgid "A new page will be created for this."
+msgstr ""
+
+#: resources/js/admin-sitepages.js:157
+msgid "This page is ready. Saving makes it the one Memzu links to."
+msgstr ""
+
+#: resources/js/admin-sitepages.js:159
+msgid "This page shows another form. Saving swaps it for the one you picked."
+msgstr ""
+
+#: resources/js/admin-sitepages.js:161
+msgid "Saving adds the form at the end of this page."
+msgstr ""
+
+#: resources/js/admin-sitepages.js:161
+msgid "Saving adds the shortcode at the end of this page."
+msgstr ""
+
+#: resources/js/admin-sitepages.js:173
+msgid "Choose a page first"
+msgstr ""
+
+#. translators: %s: page name
+#: resources/js/admin-sitepages.js:187
+#, js-format
+msgid "%s saved"
+msgstr ""
+
+#: resources/js/admin-sitepages.js:195
+msgid "— Choose a page —"
+msgstr ""
+
+#: resources/js/admin-sitepages.js:197
+msgid "+ Create a new page"
+msgstr ""
+
+#: resources/js/admin-sitepages.js:211
+msgid "Create a form first"
+msgstr ""
+
+#: resources/js/admin-templates.js:27
+#: resources/js/admin-templates.js:588
+msgid "Full page"
+msgstr ""
+
+#: resources/js/admin-templates.js:28
+#: resources/js/admin-templates.js:43
+msgid "Any website"
+msgstr ""
+
+#: resources/js/admin-templates.js:30
+msgid "Dark"
+msgstr ""
+
+#: resources/js/admin-templates.js:35
+msgid "Business"
+msgstr ""
+
+#: resources/js/admin-templates.js:38
+msgid "Warm"
+msgstr ""
+
+#: resources/js/admin-templates.js:44
+msgid "Business & SaaS"
+msgstr ""
+
+#: resources/js/admin-templates.js:45
+msgid "Education"
+msgstr ""
+
+#: resources/js/admin-templates.js:46
+msgid "Health & fitness"
+msgstr ""
+
+#: resources/js/admin-templates.js:48
+msgid "Shopping"
+msgstr ""
+
+#: resources/js/admin-templates.js:51
+msgid "Creators"
+msgstr ""
+
+#: resources/js/admin-templates.js:120
+msgid "How would you like to start?"
+msgstr ""
+
+#: resources/js/admin-templates.js:141
+msgid "Use a template"
+msgstr ""
+
+#: resources/js/admin-templates.js:141
+msgid "Pick a ready-made design. You get a matching login form and sign-up form in one click."
+msgstr ""
+
+#: resources/js/admin-templates.js:141
+msgid "Recommended"
+msgstr ""
+
+#: resources/js/admin-templates.js:145
+msgid "Start blank"
+msgstr ""
+
+#: resources/js/admin-templates.js:145
+msgid "Begin with the basic fields and build the form yourself."
+msgstr ""
+
+#: resources/js/admin-templates.js:155
+msgid "Back"
+msgstr ""
+
+#: resources/js/admin-templates.js:158
+msgid "What should this form do?"
+msgstr ""
+
+#: resources/js/admin-templates.js:160
+#: resources/js/admin-templates.js:478
+msgid "Sign-up form"
+msgstr ""
+
+#: resources/js/admin-templates.js:160
+msgid "New visitors create an account."
+msgstr ""
+
+#: resources/js/admin-templates.js:161
+msgid "Members sign in to their account."
+msgstr ""
+
+#: resources/js/admin-templates.js:199
+msgid "Search templates…"
+msgstr ""
+
+#: resources/js/admin-templates.js:201
+msgid "Show sign-up"
+msgstr ""
+
+#: resources/js/admin-templates.js:201
+msgid "Show login"
+msgstr ""
+
+#: resources/js/admin-templates.js:205
+msgid "Change the design"
+msgstr ""
+
+#: resources/js/admin-templates.js:205
+msgid "Choose a template"
+msgstr ""
+
+#: resources/js/admin-templates.js:206
+msgid "Restyle this form in one click, or start over with a complete template."
+msgstr ""
+
+#: resources/js/admin-templates.js:206
+msgid "Every template comes with a matching login form and sign-up form."
+msgstr ""
+
+#: resources/js/admin-templates.js:260
+msgid "Keep these forms?"
+msgstr ""
+
+#: resources/js/admin-templates.js:261
+msgid "They are not saved yet. Keep them as drafts to finish later, or discard them."
+msgstr ""
+
+#: resources/js/admin-templates.js:277
+msgid "Keep as drafts"
+msgstr ""
+
+#: resources/js/admin-templates.js:284
+msgid "Saved as drafts"
+msgstr ""
+
+#: resources/js/admin-templates.js:362
+msgid "No templates match"
+msgstr ""
+
+#: resources/js/admin-templates.js:362
+msgid "Try another style."
+msgstr ""
+
+#: resources/js/admin-templates.js:371
+msgid "Use template"
+msgstr ""
+
+#: resources/js/admin-templates.js:377
+msgid "Includes a login and a sign-up form"
+msgstr ""
+
+#: resources/js/admin-templates.js:377
+msgid "Login + Sign up"
+msgstr ""
+
+#: resources/js/admin-templates.js:382
+msgid "Preview"
+msgstr ""
+
+#: resources/js/admin-templates.js:442
+msgid "Apply design only"
+msgstr ""
+
+#: resources/js/admin-templates.js:446
+msgid "Replace the whole form"
+msgstr ""
+
+#: resources/js/admin-templates.js:451
+msgid "Keeps your fields and texts. Changes colors, theme, layout and the brand panel."
+msgstr ""
+
+#: resources/js/admin-templates.js:453
+msgid "Uses the template’s fields and texts too."
+msgstr ""
+
+#: resources/js/admin-templates.js:455
+msgid "Use this template"
+msgstr ""
+
+#: resources/js/admin-templates.js:460
+msgid "Creates both forms. You can edit everything afterwards."
+msgstr ""
+
+#: resources/js/admin-templates.js:461
+msgid "Need just one?"
+msgstr ""
+
+#: resources/js/admin-templates.js:463
+msgid "Only the login form"
+msgstr ""
+
+#: resources/js/admin-templates.js:463
+msgid "Only the sign-up form"
+msgstr ""
+
+#. translators: %d: number of fields
+#: resources/js/admin-templates.js:479
+#, js-format
+msgid "%d field"
+msgid_plural "%d fields"
+msgstr[0] ""
+msgstr[1] ""
+
+#: resources/js/admin-templates.js:498
+msgid "All templates"
+msgstr ""
+
+#: resources/js/admin-templates.js:512
+msgid "For this form"
+msgstr ""
+
+#: resources/js/admin-templates.js:512
+msgid "What you get"
+msgstr ""
+
+#: resources/js/admin-templates.js:548
+msgid "Your forms are ready"
+msgstr ""
+
+#. translators: %s: template name
+#: resources/js/admin-templates.js:550
+#, js-format
+msgid "“%s” created a login form and a sign-up form with the same design."
+msgstr ""
+
+#: resources/js/admin-templates.js:574
+msgid "Use them on your site now?"
+msgstr ""
+
+#: resources/js/admin-templates.js:575
+msgid "They replace the forms on your login page and sign-up page. Your old forms are kept."
+msgstr ""
+
+#: resources/js/admin-templates.js:582
+msgid "The design fills the page between your theme’s header and footer, just like the preview."
+msgstr ""
+
+#: resources/js/admin-templates.js:583
+msgid "Only the form is added to the page content. The rest of the page keeps your theme’s look."
+msgstr ""
+
+#: resources/js/admin-templates.js:587
+msgid "Show as"
+msgstr ""
+
+#: resources/js/admin-templates.js:588
+msgid "Form only"
+msgstr ""
+
+#: resources/js/admin-templates.js:595
+msgid "Not now"
+msgstr ""
+
+#: resources/js/admin-templates.js:596
+msgid "Yes, put them live"
+msgstr ""
+
+#: resources/js/admin-templates.js:615
+msgid "Live on your site"
+msgstr ""
+
+#: resources/js/admin-templates.js:616
+msgid "Visitors now see the new design."
+msgstr ""
+
+#: resources/js/admin-templates.js:621
+msgid "Done"
+msgstr ""
+
+#: resources/js/admin-templates.js:624
+msgid "Your new forms are live"
+msgstr ""
+
+#: resources/js/blocks.js:20
+msgid "Default form"
+msgstr ""
+
+#: resources/js/blocks.js:26
+msgid "Which form"
+msgstr ""
+
+#: resources/js/blocks.js:51
+msgid "Items per page"
+msgstr ""
+
+#: resources/js/blocks.js:55
+msgid "Pricing"
+msgstr ""
+
+#: resources/js/blocks.js:55
+#: resources/js/form-render.js:345
+msgid "Heading"
+msgstr ""
+
+#. translators: %s: maximum file size in kilobytes
+#: resources/js/form-render.js:149
+#, js-format
+msgid "Up to %s KB"
+msgstr ""
+
+#: resources/js/form-render.js:233
+msgid "Your theme’s header"
+msgstr ""
+
+#: resources/js/form-render.js:238
+msgid "Your theme’s footer"
+msgstr ""
+
+#: resources/js/upsell.js:32
+msgid "Payments & billing"
+msgstr ""
+
+#: resources/js/upsell.js:32
+msgid "Free includes free and one-time plans with PayPal. Pro adds recurring plans, more ways to pay and more ways to price them."
+msgstr ""
+
+#: resources/js/upsell.js:33
+msgid "Stripe"
+msgstr ""
+
+#: resources/js/upsell.js:33
+msgid "Cards, Apple Pay and Google Pay on Stripe’s secure checkout. Recurring plans renew automatically, and failed or cancelled payments update the membership on their own."
+msgstr ""
+
+#: resources/js/upsell.js:33
+msgid "A yoga studio charges $29 every month without chasing anyone."
+msgstr ""
+
+#: resources/js/upsell.js:34
+msgid "Bank transfer"
+msgstr ""
+
+#: resources/js/upsell.js:34
+msgid "Members see your bank details and invoice number. You confirm the payment with one click in the Action Center and the membership starts."
+msgstr ""
+
+#: resources/js/upsell.js:34
+msgid "A local club takes yearly fees by transfer."
+msgstr ""
+
+#: resources/js/upsell.js:35
+#: resources/js/upsell.js:235
+msgid "Recurring plans"
+msgstr ""
+
+#: resources/js/upsell.js:35
+msgid "Monthly or yearly plans that Stripe renews automatically. Members cancel from their account and keep access until the period ends."
+msgstr ""
+
+#: resources/js/upsell.js:35
+msgid "A fitness club charges $29 every month."
+msgstr ""
+
+#: resources/js/upsell.js:36
+msgid "Free trials"
+msgstr ""
+
+#: resources/js/upsell.js:36
+msgid "Give a recurring plan a trial of any length. Each member can use it once."
+msgstr ""
+
+#: resources/js/upsell.js:36
+msgid "7 days free, then $10 a month."
+msgstr ""
+
+#: resources/js/upsell.js:37
+msgid "Signup fees"
+msgstr ""
+
+#: resources/js/upsell.js:37
+msgid "Add a one-time joining fee to the first payment of a plan."
+msgstr ""
+
+#: resources/js/upsell.js:37
+msgid "$20 to join, then $15 a month."
+msgstr ""
+
+#: resources/js/upsell.js:38
+msgid "Discount codes"
+msgstr ""
+
+#: resources/js/upsell.js:38
+msgid "Percent or fixed codes for one plan or all of them, with a use limit and an end date. Members enter them at checkout."
+msgstr ""
+
+#: resources/js/upsell.js:38
+msgid "LAUNCH50 gives the first 100 members half off."
+msgstr ""
+
+#: resources/js/upsell.js:39
+msgid "Tax"
+msgstr ""
+
+#: resources/js/upsell.js:39
+msgid "A tax rate and label shown at checkout and on invoices."
+msgstr ""
+
+#: resources/js/upsell.js:39
+msgid "“VAT 20%” added to every plan."
+msgstr ""
+
+#: resources/js/upsell.js:41
+msgid "Faster sign-in for members, a second step for safety and fewer fake accounts."
+msgstr ""
+
+#: resources/js/upsell.js:42
+msgid "Google & Facebook login"
+msgstr ""
+
+#: resources/js/upsell.js:42
+msgid "“Continue with Google” and “Continue with Facebook” on your forms. New visitors get an account at once, and members connect or disconnect them on their account page."
+msgstr ""
+
+#: resources/js/upsell.js:42
+msgid "More sign-ups, because nobody has to invent a password."
+msgstr ""
+
+#: resources/js/upsell.js:43
+#: resources/js/upsell.js:239
+msgid "Two-step login"
+msgstr ""
+
+#: resources/js/upsell.js:43
+msgid "After the password, a 6-digit code from Google Authenticator, Microsoft Authenticator or Authy, or a code by email. Ten backup codes for a lost phone. Works on Memzu forms, wp-login.php and WooCommerce login, and after Google or Facebook login."
+msgstr ""
+
+#: resources/js/upsell.js:43
+msgid "A stolen password is no longer enough to get in."
+msgstr ""
+
+#: resources/js/upsell.js:44
+msgid "Two-step login for chosen roles"
+msgstr ""
+
+#: resources/js/upsell.js:44
+msgid "Make the second step required for roles you choose, such as administrators and editors. You can reset it for a member who lost access."
+msgstr ""
+
+#: resources/js/upsell.js:44
+msgid "Every administrator must use a code."
+msgstr ""
+
+#: resources/js/upsell.js:45
+msgid "Captcha"
+msgstr ""
+
+#: resources/js/upsell.js:45
+msgid "Google reCAPTCHA, hCaptcha or Cloudflare Turnstile on your forms, plus a math question on login forms."
+msgstr ""
+
+#: resources/js/upsell.js:45
+msgid "Bots stop creating accounts overnight."
+msgstr ""
+
+#: resources/js/upsell.js:46
+msgid "Honeypot"
+msgstr ""
+
+#: resources/js/upsell.js:46
+msgid "A hidden field that people never see but bots fill in, so their sign-ups are rejected quietly."
+msgstr ""
+
+#: resources/js/upsell.js:46
+msgid "Spam stops without bothering real visitors."
+msgstr ""
+
+#: resources/js/upsell.js:47
+msgid "Email domain rules"
+msgstr ""
+
+#: resources/js/upsell.js:47
+msgid "Allow sign-ups only from the email domains you list, or block the ones you don’t want."
+msgstr ""
+
+#: resources/js/upsell.js:47
+msgid "Only @yourcompany.com addresses can join."
+msgstr ""
+
+#: resources/js/upsell.js:48
+msgid "Invite codes"
+msgstr ""
+
+#: resources/js/upsell.js:48
+msgid "People can sign up only with a code you gave them."
+msgstr ""
+
+#: resources/js/upsell.js:48
+msgid "A private alumni group stays private."
+msgstr ""
+
+#: resources/js/upsell.js:49
+#: resources/js/upsell.js:241
+msgid "Redirect per role"
+msgstr ""
+
+#: resources/js/upsell.js:49
+msgid "Send each role to its own page after login, on Memzu forms and on wp-login.php."
+msgstr ""
+
+#: resources/js/upsell.js:49
+msgid "Customers land on the shop, students on their courses."
+msgstr ""
+
+#: resources/js/upsell.js:51
+msgid "Free has 16 basic field types. Pro adds 21 more, plus steps and conditional logic."
+msgstr ""
+
+#: resources/js/upsell.js:52
+msgid "21 more field types"
+msgstr ""
+
+#: resources/js/upsell.js:52
+msgid "Dropdown, checkbox, terms and consent, heading, text block, divider, extra email, number, link, date, country, single choice, multiple choice, picture choice, rating, file upload, hidden value, invite code, math challenge, the social login element and steps."
+msgstr ""
+
+#: resources/js/upsell.js:52
+msgid "A job board asks for a CV upload and years of experience."
+msgstr ""
+
+#: resources/js/upsell.js:53
+msgid "Multi-step forms"
+msgstr ""
+
+#: resources/js/upsell.js:53
+msgid "Split a long form into steps with a progress bar, Back and Continue buttons."
+msgstr ""
+
+#: resources/js/upsell.js:53
+msgid "Step 1: your details. Step 2: your ticket."
+msgstr ""
+
+#: resources/js/upsell.js:54
+msgid "Conditional logic"
+msgstr ""
+
+#: resources/js/upsell.js:54
+msgid "Show or hide any field based on other answers, with “all” or “any” rules."
+msgstr ""
+
+#: resources/js/upsell.js:54
+msgid "The Company field appears only for business attendees."
+msgstr ""
+
+#. translators: %d: number of Pro template sets
+#: resources/js/upsell.js:56
+#, js-format
+msgid "Free has 2 template sets. Pro adds %d more for different industries. Each set has a matching login and sign-up form you can change in the builder."
+msgstr ""
+
+#: resources/js/upsell.js:57
+msgid "Community & content"
+msgstr ""
+
+#: resources/js/upsell.js:57
+msgid "Help members find each other and keep content coming."
+msgstr ""
+
+#: resources/js/upsell.js:58
+msgid "Member directory"
+msgstr ""
+
+#: resources/js/upsell.js:58
+msgid "A searchable page of members with plan filters and sorting. You choose which roles and plans appear and whether visitors must log in to see it."
+msgstr ""
+
+#: resources/js/upsell.js:58
+msgid "An association lists its members by plan."
+msgstr ""
+
+#: resources/js/upsell.js:59
+msgid "Public profiles"
+msgstr ""
+
+#: resources/js/upsell.js:59
+msgid "A profile page for every member with their photo, bio and the fields you mark as public. Members can hide their own profile."
+msgstr ""
+
+#: resources/js/upsell.js:59
+msgid "Coaches share a link to their profile."
+msgstr ""
+
+#: resources/js/upsell.js:60
+#: resources/js/upsell.js:244
+msgid "Drip content"
+msgstr ""
+
+#: resources/js/upsell.js:60
+msgid "Open a post, page or access rule a chosen number of days after a member joins. Until then they see a countdown."
+msgstr ""
+
+#: resources/js/upsell.js:60
+msgid "A new lesson opens every week."
+msgstr ""
+
+#: resources/js/upsell.js:62
+msgid "Insights & tools"
+msgstr ""
+
+#: resources/js/upsell.js:62
+msgid "See what works and move members in quickly."
+msgstr ""
+
+#: resources/js/upsell.js:63
+msgid "Form funnel"
+msgstr ""
+
+#: resources/js/upsell.js:63
+msgid "Views, starts and sign-ups for every form, with the conversion rate."
+msgstr ""
+
+#: resources/js/upsell.js:63
+msgid "Find out that a long form loses half its visitors."
+msgstr ""
+
+#: resources/js/upsell.js:64
+msgid "Revenue numbers"
+msgstr ""
+
+#: resources/js/upsell.js:64
+msgid "Monthly recurring revenue, active trials and cancellations on the dashboard."
+msgstr ""
+
+#: resources/js/upsell.js:64
+msgid "See at a glance if this month is better than the last."
+msgstr ""
+
+#: resources/js/upsell.js:65
+msgid "CSV member import"
+msgstr ""
+
+#: resources/js/upsell.js:65
+msgid "Import members from a CSV file with a plan and a role, and optionally email each one a link to set a password."
+msgstr ""
+
+#: resources/js/upsell.js:65
+msgid "Move 2,000 members from another plugin in one go."
+msgstr ""
+
+#: resources/js/upsell.js:66
+msgid "WooCommerce billing fill"
+msgstr ""
+
+#: resources/js/upsell.js:66
+msgid "With WooCommerce, the name, email, phone and country from the sign-up form fill the customer’s billing details."
+msgstr ""
+
+#: resources/js/upsell.js:66
+msgid "Members don’t type their details twice at the shop checkout."
+msgstr ""
+
+#. translators: %d: number of trial days
+#: resources/js/upsell.js:106
+#, js-format
+msgid "Start %d-day free trial"
+msgstr ""
+
+#: resources/js/upsell.js:118
+msgid "Watch demo"
+msgstr ""
+
+#: resources/js/upsell.js:130
+msgid "Memzu Pro demo, played from YouTube."
+msgstr ""
+
+#: resources/js/upsell.js:143
+msgid "Available in Memzu Pro"
+msgstr ""
+
+#: resources/js/upsell.js:147
+#: resources/js/upsell.js:171
+msgid "For example:"
+msgstr ""
+
+#. translators: %s: name of a group of Pro features
+#: resources/js/upsell.js:153
+#, js-format
+msgid "All %s features"
+msgstr ""
+
+#. translators: %s: template name
+#: resources/js/upsell.js:180
+#, js-format
+msgid "%s template"
+msgstr ""
+
+#: resources/js/upsell.js:192
+msgid "Everything in Memzu Pro"
+msgstr ""
+
+#: resources/js/upsell.js:193
+msgid "Everything in the free plugin keeps working. Pro adds the features listed on this page."
+msgstr ""
+
+#: resources/js/upsell.js:195
+msgid "extra features"
+msgstr ""
+
+#: resources/js/upsell.js:196
+msgid "more field types"
+msgstr ""
+
+#: resources/js/upsell.js:197
+msgid "more template sets"
+msgstr ""
+
+#: resources/js/upsell.js:203
+msgid "Pro features"
+msgstr ""
+
+#: resources/js/upsell.js:221
+msgid "Included"
+msgstr ""
+
+#: resources/js/upsell.js:224
+msgid "Not included"
+msgstr ""
+
+#: resources/js/upsell.js:227
+msgid "Drag-and-drop form builder"
+msgstr ""
+
+#: resources/js/upsell.js:228
+msgid "Member account page, profile editing and password change"
+msgstr ""
+
+#: resources/js/upsell.js:229
+msgid "Unlimited plans and members, no fee from Memzu"
+msgstr ""
+
+#: resources/js/upsell.js:230
+msgid "PayPal checkout and invoices"
+msgstr ""
+
+#: resources/js/upsell.js:231
+msgid "Content restriction, teaser and menu visibility"
+msgstr ""
+
+#: resources/js/upsell.js:232
+msgid "Email confirmation, admin approval and emails you can edit"
+msgstr ""
+
+#: resources/js/upsell.js:233
+msgid "Field types"
+msgstr ""
+
+#: resources/js/upsell.js:234
+msgid "Template sets"
+msgstr ""
+
+#: resources/js/upsell.js:236
+msgid "Stripe and bank transfer"
+msgstr ""
+
+#: resources/js/upsell.js:237
+msgid "Free trials, signup fees, discount codes and tax"
+msgstr ""
+
+#: resources/js/upsell.js:238
+msgid "Google and Facebook login"
+msgstr ""
+
+#: resources/js/upsell.js:240
+msgid "Captcha, honeypot, email domain rules and invite codes"
+msgstr ""
+
+#: resources/js/upsell.js:242
+msgid "Multi-step forms and conditional logic"
+msgstr ""
+
+#: resources/js/upsell.js:243
+msgid "Member directory and public profiles"
+msgstr ""
+
+#: resources/js/upsell.js:245
+msgid "Form funnel and revenue numbers"
+msgstr ""
+
+#: resources/js/upsell.js:246
+msgid "CSV member import and WooCommerce billing fill"
+msgstr ""
+
+#: resources/js/upsell.js:249
+msgid "Free and Pro side by side"
+msgstr ""
+
+#: resources/js/upsell.js:262
+msgid "Try every Pro feature on your own site"
+msgstr ""
+
+#: resources/js/upsell.js:282
+msgid "Go Pro"
+msgstr ""
+
+#: resources/js/upsell.js:301
+msgid "adds Stripe, trials, Google and Facebook login, two-step login, a member directory and more."
+msgstr ""
+
+#: resources/js/upsell.js:303
+msgid "See all Pro features"
+msgstr ""
+
+#: resources/js/upsell.js:325
+msgid "Hide"
+msgstr ""
+
+#: resources/js/upsell.js:325
+msgid "Hide Pro tips"
+msgstr ""
+
+#: resources/js/upsell.js:330
+msgid "More in Pro:"
+msgstr ""
+
+#. translators: %d: number of Pro template sets
+#: resources/js/upsell.js:342
+#, js-format
+msgid "%d more template sets in Pro"
+msgstr ""
+
+#: resources/js/upsell.js:343
+msgid "Courses, fitness, clinics, real estate, shops, events and more."
+msgstr ""
+
+#: resources/js/upsell.js:356
+msgid "21 more field types, steps and conditional logic"
+msgstr ""

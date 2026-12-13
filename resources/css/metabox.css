@@ -1,0 +1,15 @@
+/* Memzu — post access box and menu item field */
+.memzu-box__when { display: none; padding-top: 4px; }
+.memzu-box:has(#memzu-mode option[value="plans"]:checked) .memzu-box__when--plans,
+.memzu-box:has(#memzu-mode option[value="roles"]:checked) .memzu-box__when--roles,
+.memzu-box:has(#memzu-mode option[value="plans"]:checked) .memzu-box__when--locked,
+.memzu-box:has(#memzu-mode option[value="roles"]:checked) .memzu-box__when--locked,
+.memzu-box:has(#memzu-mode option[value="logged_in"]:checked) .memzu-box__when--locked { display: block; }
+.memzu-box__check { display: flex; align-items: center; gap: 6px; margin: 6px 0; }
+.memzu-box__hint { color: #646970; font-size: 12px; margin: 6px 0 10px; }
+.memzu-box label[for] { display: block; font-weight: 500; margin-bottom: 4px; }
+.memzu-dot { width: 8px; height: 8px; border-radius: 50%; display: inline-block; }
+.memzu-menu-field { margin: 8px 0; }
+.memzu-menu-field select { display: block; margin: 4px 0; width: 100%; }
+.memzu-menu-plans { display: flex; flex-wrap: wrap; gap: 4px 12px; }
+.memzu-menu-field:not(:has(option[value="plans"]:checked)) .memzu-menu-plans { display: none; }
